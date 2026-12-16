@@ -1,0 +1,8 @@
+Kanji readings and meanings: KANJIDIC2, Electronic Dictionary Research and Development Group (EDRDG).
+Vocabulary examples and English glosses: JMdict, Electronic Dictionary Research and Development Group (EDRDG).
+Both data sources are used under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0).
+The derived dictionary data in kanji_data.json is provided under the same license.
+License: https://creativecommons.org/licenses/by-sa/4.0/
+KANJIDIC: https://www.edrdg.org/wiki/index.php/KANJIDIC_Project
+JMdict: https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
+EDRDG licence details: https://www.edrdg.org/edrdg/licence.html

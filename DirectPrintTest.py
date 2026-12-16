@@ -1,13 +1,15 @@
 import json
 import os
+import random
 import threading
 import time
 import tkinter as tk
+from datetime import datetime, timedelta
 from tkinter import messagebox
 
 import win32print
 import win32ui
-from PIL import Image, ImageDraw, ImageFont, ImageWin
+from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageWin
 
 
 WIDTH = 576
@@ -27,7 +29,27 @@ GOOGLE_CREDENTIALS_FILE = os.path.join(APP_DIR, "credentials.json")
 GOOGLE_TOKEN_FILE = os.path.join(APP_DIR, "token.json")
 PRINTED_TASKS_FILE = os.path.join(APP_DIR, "printed_tasks.json")
 APP_SETTINGS_FILE = os.path.join(APP_DIR, "settings.json")
+KANJI_DATA_FILE = os.path.join(APP_DIR, "kanji_data.json")
+CLONE_WARS_WISDOMS_FILE = os.path.join(APP_DIR, "clone_wars_wisdoms.json")
+CLONE_WARS_PRINT_STATE_FILE = os.path.join(APP_DIR, "clone_wars_print_state.json")
+CLONE_WARS_LOGO_SHEET_FILE = os.path.join(APP_DIR, "clone_wars_logos.png")
 GOOGLE_TASKS_SCOPES = ["https://www.googleapis.com/auth/tasks.readonly"]
+
+CLONE_WARS_LOGO_CENTERS_X = [365, 552, 739, 924, 1109, 1291, 1482, 1667, 1848, 2033]
+CLONE_WARS_LOGO_ROWS_Y = [
+    (338, 445),
+    (559, 666),
+    (780, 892),
+    (1016, 1124),
+    (1231, 1337),
+    (1435, 1541),
+    (1635, 1743),
+    (1841, 1954),
+    (2050, 2157),
+    (2270, 2380),
+    (2492, 2600),
+    (2712, 2819),
+]
 
 INK_DARK = "#171421"
 INK_PANEL = "#241d35"
@@ -145,6 +167,13 @@ def load_font(size):
         return ImageFont.load_default()
 
 
+def load_kanji_font(size):
+    try:
+        return ImageFont.truetype("C:/Windows/Fonts/msgothic.ttc", size)
+    except OSError:
+        return ImageFont.load_default()
+
+
 def text_size(draw, text, font):
     bbox = draw.textbbox((0, 0), text, font=font)
     return bbox[2] - bbox[0], bbox[3] - bbox[1]
@@ -210,6 +239,23 @@ def draw_separator(draw, y):
     return y + BLOCK_SPACING
 
 
+def load_random_clone_logo():
+    crop_boxes = [
+        (center_x - 78, top_y - 5, center_x + 78, bottom_y + 5)
+        for top_y, bottom_y in CLONE_WARS_LOGO_ROWS_Y
+        for center_x in CLONE_WARS_LOGO_CENTERS_X
+    ]
+    try:
+        with Image.open(CLONE_WARS_LOGO_SHEET_FILE) as sheet:
+            crop = sheet.convert("RGB").crop(random.choice(crop_boxes)).convert("L")
+    except OSError:
+        return None
+
+    logo = crop.point(lambda value: 0 if value >= 190 else 255)
+    bounds = ImageChops.difference(logo, Image.new("L", logo.size, 255)).getbbox()
+    return logo.crop(bounds) if bounds else None
+
+
 def make_receipt_image(receipt):
     title_font = load_font(receipt.get("title_size", TITLE_FONT_SIZE))
     body_font = load_font(receipt.get("body_size", BODY_FONT_SIZE))
@@ -241,6 +287,18 @@ def make_receipt_image(receipt):
         y = draw_wrapped_text(draw, f'Deadline: {receipt["deadline"]}', meta_font, y, max_width)
         y += BLOCK_SPACING
 
+    logo = receipt.get("logo_image")
+    if logo is not None:
+        logo = logo.convert("L")
+        max_logo_width = WIDTH // 2
+        max_logo_height = 190
+        resampling = getattr(Image, "Resampling", Image)
+        logo.thumbnail((max_logo_width, max_logo_height), resampling.LANCZOS)
+        y += BLOCK_SPACING
+        x = (WIDTH - logo.width) // 2
+        img.paste(logo, (x, y))
+        y += logo.height + MARGIN
+
     bottom_padding = max(0, receipt.get("bottom_padding", BOTTOM_PADDING))
     final_height = max(y + MARGIN + bottom_padding, 120)
 
@@ -258,6 +316,63 @@ def make_receipt_image(receipt):
         )
 
     return img.crop((0, 0, WIDTH, final_height))
+
+
+def make_kanji_image(entry):
+    img = Image.new("L", (WIDTH, 3000), 255)
+    draw = ImageDraw.Draw(img)
+    title_font = load_kanji_font(34)
+    body_font = load_kanji_font(26)
+    kanji_font = load_kanji_font(220)
+    y = MARGIN
+
+    y = draw_wrapped_text(draw, "KANJIHARJOITUS", title_font, y, WIDTH - 2 * MARGIN, x=MARGIN)
+    y = draw_separator(draw, y + 4)
+
+    bbox = draw.textbbox((0, 0), entry["kanji"], font=kanji_font)
+    kanji_width = bbox[2] - bbox[0]
+    draw.text(((WIDTH - kanji_width) // 2, y), entry["kanji"], font=kanji_font, fill=0)
+    y += (bbox[3] - bbox[1]) + 20
+    y = draw_separator(draw, y)
+
+    on_readings = ", ".join(entry.get("on_readings", [])) or "-"
+    kun_readings = ", ".join(entry.get("kun_readings", [])) or "-"
+    meanings = ", ".join(entry.get("meanings", [])) or "-"
+    for label, value in (
+        ("ON", on_readings),
+        ("KUN", kun_readings),
+        ("MERKITYS (EN)", meanings),
+    ):
+        y = draw_wrapped_text(draw, f"{label}: {value}", body_font, y, WIDTH - 2 * MARGIN)
+        y += 6
+
+    y = draw_separator(draw, y + 4)
+    y = draw_wrapped_text(draw, "ESIMERKKISANAT", title_font, y, WIDTH - 2 * MARGIN)
+    y += 4
+    for example in entry.get("examples", []):
+        word = f"{example['word']} ({example['reading']})"
+        y = draw_wrapped_text(draw, word, body_font, y, WIDTH - 2 * MARGIN)
+        y = draw_wrapped_text(draw, example["meaning"], load_kanji_font(22), y, WIDTH - 2 * MARGIN, x=MARGIN + 12)
+        y += 8
+
+    return img.crop((0, 0, WIDTH, y + MARGIN))
+
+
+def print_kanji_entry(entry):
+    printer_name = win32print.GetDefaultPrinter()
+    hdc = win32ui.CreateDC()
+    hdc.CreatePrinterDC(printer_name)
+
+    try:
+        image = make_kanji_image(entry)
+        dib = ImageWin.Dib(image)
+        hdc.StartDoc("Kanji practice")
+        hdc.StartPage()
+        dib.draw(hdc.GetHandleOutput(), (0, 0, image.width, image.height))
+        hdc.EndPage()
+        hdc.EndDoc()
+    finally:
+        hdc.DeleteDC()
 
 
 def print_receipt(receipt):
@@ -336,6 +451,84 @@ def load_app_settings():
 def save_app_settings(settings):
     with open(APP_SETTINGS_FILE, "w", encoding="utf-8") as file:
         json.dump(settings, file, indent=2)
+
+
+def load_kanji_data():
+    with open(KANJI_DATA_FILE, "r", encoding="utf-8") as kanji_file:
+        return json.load(kanji_file)
+
+
+def load_clone_wars_wisdoms():
+    try:
+        with open(CLONE_WARS_WISDOMS_FILE, "r", encoding="utf-8") as file:
+            items = json.load(file)
+    except (OSError, json.JSONDecodeError):
+        return []
+
+    if not isinstance(items, list):
+        return []
+
+    return [
+        item
+        for item in items
+        if isinstance(item, dict) and isinstance(item.get("quote"), str) and item["quote"].strip()
+    ]
+
+
+def load_clone_wars_print_state():
+    default_state = {
+        "enabled": True,
+        "last_printed_date": "",
+        "current_quote_date": "",
+        "current_quote_index": -1,
+        "used_indices": [],
+    }
+    try:
+        with open(CLONE_WARS_PRINT_STATE_FILE, "r", encoding="utf-8") as file:
+            saved_state = json.load(file)
+    except (OSError, json.JSONDecodeError):
+        return default_state
+
+    if not isinstance(saved_state, dict):
+        return default_state
+
+    return {
+        "enabled": bool(saved_state.get("enabled", True)),
+        "last_printed_date": str(saved_state.get("last_printed_date", "")),
+        "current_quote_date": str(saved_state.get("current_quote_date", "")),
+        "current_quote_index": clamp_int(saved_state.get("current_quote_index"), -1, -1, 1000000),
+        "next_index": max(0, clamp_int(saved_state.get("next_index"), 0, 0, 1000000)),
+        "used_indices": [
+            index
+            for index in saved_state.get("used_indices", [])
+            if isinstance(index, int) and not isinstance(index, bool) and index >= 0
+        ] if isinstance(saved_state.get("used_indices", []), list) else [],
+    }
+
+
+def save_clone_wars_print_state(state):
+    with open(CLONE_WARS_PRINT_STATE_FILE, "w", encoding="utf-8") as file:
+        json.dump(state, file, ensure_ascii=False, indent=2)
+
+
+def make_clone_wars_receipt(item):
+    settings = load_app_settings()
+    return {
+        "use_title": False,
+        "title": "",
+        "use_body": True,
+        "body": item["quote"].strip(),
+        "use_deadline": False,
+        "deadline": "",
+        "use_category": False,
+        "category_icon": "",
+        "category_name": "",
+        "logo_image": load_random_clone_logo(),
+        "title_size": settings["title_size"],
+        "body_size": settings["body_size"],
+        "meta_size": settings["meta_size"],
+        "bottom_padding": settings["bottom_padding"],
+    }
 
 
 def format_google_due_date(due_value):
@@ -488,6 +681,9 @@ def run_google_tasks_monitor(stop_event, update_status):
 
 
 def main():
+    daily_wisdoms = load_clone_wars_wisdoms()
+    daily_wisdom_state = load_clone_wars_print_state()
+
     root = tk.Tk()
     root.title("Kuittitulostin")
     root.geometry("680x780")
@@ -522,6 +718,272 @@ def main():
     frame.pack(fill=tk.BOTH, expand=True)
     frame.columnconfigure(1, weight=1)
     frame.rowconfigure(2, weight=1)
+
+    hub = tk.Frame(root, padx=34, pady=34, bg=INK_DARK)
+    hub.columnconfigure(0, weight=1)
+    hub_title = tk.Label(
+        hub,
+        text="VALITSE TOIMINTO",
+        bg=INK_DARK,
+        fg=INK_GREEN,
+        font=("Consolas", 20, "bold"),
+    )
+    hub_title.grid(row=0, column=0, sticky="w", pady=(0, 8))
+    hub_intro = tk.Label(
+        hub,
+        text="Mita haluat tulostaa tanaan?",
+        bg=INK_DARK,
+        fg=INK_MUTED,
+        font=("Consolas", 11),
+    )
+    hub_intro.grid(row=1, column=0, sticky="w", pady=(0, 24))
+
+    def show_todo_view():
+        hub.pack_forget()
+        frame.pack(fill=tk.BOTH, expand=True)
+
+    todo_card = tk.Button(
+        hub,
+        text="TEHTAVIEN TULOSTUS\n\nGoogle Tasks -tehtavat ja oma kuittituloste",
+        command=show_todo_view,
+        anchor="w",
+        justify=tk.LEFT,
+        bg=INK_PANEL,
+        fg=INK_TEXT,
+        activebackground=INK_PANEL_ALT,
+        activeforeground=INK_GREEN,
+        relief=tk.FLAT,
+        font=("Consolas", 12, "bold"),
+        padx=22,
+        pady=20,
+        cursor="hand2",
+    )
+    todo_card.grid(row=2, column=0, sticky="ew", pady=(0, 12))
+
+    kanji_page = tk.Frame(root, padx=24, pady=24, bg=INK_DARK)
+    kanji_entries = load_kanji_data()
+    kanji_title = tk.Label(
+        kanji_page,
+        text=f"KANJIT · {len(kanji_entries)} MERKKIA",
+        bg=INK_DARK,
+        fg=INK_CYAN,
+        font=("Consolas", 18, "bold"),
+    )
+    kanji_title.pack(anchor="w", pady=(0, 8))
+    kanji_note = tk.Label(
+        kanji_page,
+        text="Minna no nihongo I · ryhmitelty oppitunneittain · merkitykset englanniksi · KANJIDIC2 + JMdict (CC BY-SA 4.0)",
+        bg=INK_DARK,
+        fg=INK_MUTED,
+        font=("Consolas", 10),
+        justify=tk.LEFT,
+        wraplength=620,
+    )
+    kanji_note.pack(anchor="w", pady=(0, 12))
+    kanji_content = tk.Frame(kanji_page, bg=INK_PANEL, padx=14, pady=12)
+    kanji_scroll = tk.Scrollbar(kanji_content)
+    kanji_scroll.pack(side=tk.RIGHT, fill=tk.Y)
+    kanji_list = tk.Text(
+        kanji_content,
+        wrap=tk.WORD,
+        yscrollcommand=kanji_scroll.set,
+        bg=INK_PANEL,
+        fg=INK_TEXT,
+        insertbackground=INK_GREEN,
+        relief=tk.FLAT,
+        font=("Yu Gothic UI", 16),
+        padx=8,
+        pady=8,
+        state=tk.DISABLED,
+    )
+    kanji_list.pack(side=tk.LEFT, fill=tk.BOTH, expand=True)
+    kanji_scroll.configure(command=kanji_list.yview)
+    grouped_kanji = {}
+    kanji_by_character = {item["kanji"]: item for item in kanji_entries}
+    selected_kanji = tk.StringVar(value=kanji_entries[0]["kanji"])
+    kanji_print_status = tk.StringVar(value="Klikkaa kanjia listasta ja tulosta se.")
+    kanji_tags = {character: f"kanji_{ord(character):x}" for character in kanji_by_character}
+    selected_tag = {"name": None}
+
+    def select_kanji(character):
+        previous_tag = selected_tag["name"]
+        if previous_tag:
+            kanji_list.tag_configure(previous_tag, background=INK_PANEL, foreground=INK_TEXT)
+        selected_kanji.set(character)
+        selected_tag["name"] = kanji_tags[character]
+        kanji_list.tag_configure(selected_tag["name"], background=INK_GREEN, foreground=INK_DARK)
+        kanji_print_status.set(f"Valittu kanji: {character}")
+
+    for item in kanji_entries:
+        grouped_kanji.setdefault(item["lesson"], []).append(item["kanji"])
+    kanji_list.configure(state=tk.NORMAL)
+    for lesson, characters in grouped_kanji.items():
+        kanji_list.insert(tk.END, f"{lesson}\n", "heading")
+        kanji_list.insert(tk.END, "  ")
+        for character in characters:
+            tag = kanji_tags[character]
+            kanji_list.insert(tk.END, character, tag)
+            kanji_list.tag_bind(
+                tag,
+                "<Button-1>",
+                lambda _event, selected=character: select_kanji(selected),
+            )
+            kanji_list.tag_bind(tag, "<Enter>", lambda _event: kanji_list.configure(cursor="hand2"))
+            kanji_list.tag_bind(tag, "<Leave>", lambda _event: kanji_list.configure(cursor="xterm"))
+            kanji_list.insert(tk.END, "  ")
+        kanji_list.insert(tk.END, "\n\n")
+    kanji_list.tag_configure("heading", foreground=INK_GREEN, font=("Consolas", 11, "bold"))
+    kanji_list.configure(state=tk.DISABLED)
+    kanji_list.configure(cursor="xterm")
+    select_kanji(kanji_entries[0]["kanji"])
+
+    kanji_actions = tk.Frame(kanji_page, bg=INK_DARK)
+    kanji_actions.pack(fill=tk.X, pady=(0, 10))
+    tk.Label(
+        kanji_actions,
+        text="Klikkaa kanjia listasta ja tulosta se:",
+        bg=INK_DARK,
+        fg=INK_TEXT,
+        font=("Consolas", 10, "bold"),
+    ).pack(side=tk.LEFT, padx=(0, 8))
+
+    def handle_kanji_print():
+        entry = kanji_by_character[selected_kanji.get()]
+        try:
+            print_kanji_entry(entry)
+        except Exception as exc:
+            kanji_print_status.set("Tulostus epaonnistui.")
+            messagebox.showerror("Kanji-tulostus epaonnistui", str(exc))
+            return
+        kanji_print_status.set(f"Tulostettu kanji: {entry['kanji']}")
+
+    def handle_random_kanji_print():
+        selected_kanji.set(random.choice(list(kanji_by_character)))
+        handle_kanji_print()
+
+    kanji_print_button = tk.Button(
+        kanji_actions,
+        text="Tulosta valittu",
+        command=handle_kanji_print,
+        bg=INK_GREEN,
+        fg=INK_DARK,
+        activebackground=INK_PINK,
+        activeforeground=INK_TEXT,
+        relief=tk.FLAT,
+        font=("Consolas", 10, "bold"),
+        padx=12,
+        pady=8,
+    )
+    kanji_print_button.pack(side=tk.LEFT, padx=(0, 8))
+    kanji_random_button = tk.Button(
+        kanji_actions,
+        text="Arvo ja tulosta",
+        command=handle_random_kanji_print,
+        bg=INK_PANEL_ALT,
+        fg=INK_TEXT,
+        activebackground=INK_PINK,
+        activeforeground=INK_TEXT,
+        relief=tk.FLAT,
+        font=("Consolas", 10, "bold"),
+        padx=12,
+        pady=8,
+    )
+    kanji_random_button.pack(side=tk.LEFT)
+    kanji_status_label = tk.Label(
+        kanji_page,
+        textvariable=kanji_print_status,
+        bg=INK_DARK,
+        fg=INK_MUTED,
+        anchor="w",
+        font=("Consolas", 9),
+    )
+    kanji_status_label.pack(fill=tk.X, pady=(0, 8))
+
+    def show_hub():
+        kanji_page.pack_forget()
+        frame.pack_forget()
+        hub.pack(fill=tk.BOTH, expand=True)
+
+    kanji_home_button = tk.Button(
+        kanji_page,
+        text="Etusivu",
+        command=show_hub,
+        bg=INK_PANEL_ALT,
+        fg=INK_TEXT,
+        activebackground=INK_PINK,
+        activeforeground=INK_TEXT,
+        relief=tk.FLAT,
+        font=("Consolas", 10, "bold"),
+        padx=12,
+        pady=8,
+    )
+    kanji_home_button.pack(anchor="e")
+    kanji_content.pack(fill=tk.BOTH, expand=True, pady=(12, 0))
+
+    def show_kanji_page():
+        hub.pack_forget()
+        kanji_page.pack(fill=tk.BOTH, expand=True)
+
+    kanji_card = tk.Button(
+        hub,
+        text="KANJIEN KERTAUS\n\n218 Minna no nihongo I -kanjia oppitunneittain",
+        command=show_kanji_page,
+        anchor="w",
+        justify=tk.LEFT,
+        bg=INK_PANEL,
+        fg=INK_TEXT,
+        activebackground=INK_PANEL_ALT,
+        activeforeground=INK_CYAN,
+        relief=tk.FLAT,
+        font=("Consolas", 12, "bold"),
+        padx=22,
+        pady=20,
+        cursor="hand2",
+    )
+    kanji_card.grid(row=3, column=0, sticky="ew")
+
+    daily_wisdom_frame = tk.Frame(hub, bg=INK_PANEL, padx=16, pady=12)
+    daily_wisdom_frame.grid(row=4, column=0, sticky="ew", pady=(16, 0))
+    daily_wisdom_enabled = tk.BooleanVar(value=daily_wisdom_state["enabled"])
+    daily_wisdom_status = tk.StringVar()
+    daily_wisdom_toggle = tk.Checkbutton(
+        daily_wisdom_frame,
+        text="Tulosta Clone Wars -viisaus paivittain klo 9.00",
+        variable=daily_wisdom_enabled,
+        bg=INK_PANEL,
+        fg=INK_TEXT,
+        activebackground=INK_PANEL,
+        activeforeground=INK_GREEN,
+        selectcolor=INK_PANEL_ALT,
+        font=("Consolas", 10, "bold"),
+        relief=tk.FLAT,
+    )
+    daily_wisdom_toggle.pack(anchor="w")
+    daily_wisdom_test_button = tk.Button(
+        daily_wisdom_frame,
+        text="Tulosta paivan lainaus uudelleen",
+        command=lambda: print_daily_wisdom_again(),
+        bg=INK_PANEL_ALT,
+        fg=INK_TEXT,
+        activebackground=INK_PINK,
+        activeforeground=INK_TEXT,
+        relief=tk.FLAT,
+        font=("Consolas", 9, "bold"),
+        padx=10,
+        pady=6,
+    )
+    daily_wisdom_test_button.pack(anchor="w", pady=(6, 0))
+    daily_wisdom_status_label = tk.Label(
+        daily_wisdom_frame,
+        textvariable=daily_wisdom_status,
+        bg=INK_PANEL,
+        fg=INK_MUTED,
+        anchor="w",
+        justify=tk.LEFT,
+        wraplength=560,
+        font=("Consolas", 9),
+    )
+    daily_wisdom_status_label.pack(fill=tk.X, pady=(4, 0))
 
     saved_settings = load_app_settings()
 
@@ -842,6 +1304,139 @@ def main():
         )
         google_thread.start()
 
+    daily_schedule_after_id = None
+    daily_wisdom_thread = None
+
+    def update_daily_wisdom_status(message):
+        try:
+            root.after(0, daily_wisdom_status.set, message)
+        except tk.TclError:
+            pass
+
+    def schedule_daily_wisdom():
+        nonlocal daily_schedule_after_id
+        if daily_schedule_after_id is not None:
+            try:
+                root.after_cancel(daily_schedule_after_id)
+            except tk.TclError:
+                pass
+            daily_schedule_after_id = None
+
+        if not daily_wisdom_enabled.get():
+            return
+        if not daily_wisdoms:
+            daily_wisdom_status.set(
+                "Lisää lainaukset tiedostoon clone_wars_wisdoms.json, jotta automaattitulostus voi alkaa."
+            )
+            return
+
+        now = datetime.now()
+        today = now.date().isoformat()
+        state = load_clone_wars_print_state()
+        target = now.replace(hour=9, minute=0, second=0, microsecond=0)
+        if state["last_printed_date"] == today or now >= target:
+            target += timedelta(days=1) if state["last_printed_date"] == today else timedelta(0)
+        delay_ms = max(1000, int((target - now).total_seconds() * 1000))
+        daily_wisdom_status.set("Seuraava automaattitulostus klo 9.00.")
+        daily_schedule_after_id = root.after(delay_ms, print_daily_wisdom)
+
+    def get_today_wisdom_index(state, today):
+        current_index = state["current_quote_index"]
+        if state["current_quote_date"] == today and 0 <= current_index < len(daily_wisdoms):
+            return current_index
+
+        # Migrate the previously saved sequential index if today's quote was already printed.
+        if state["last_printed_date"] == today and daily_wisdoms:
+            current_index = (state["next_index"] - 1) % len(daily_wisdoms)
+            used = {index for index in state["used_indices"] if index < len(daily_wisdoms)}
+            used.add(current_index)
+            state["used_indices"] = sorted(used)
+        else:
+            used = {index for index in state["used_indices"] if index < len(daily_wisdoms)}
+            available = [index for index in range(len(daily_wisdoms)) if index not in used]
+            if not available:
+                used.clear()
+                available = list(range(len(daily_wisdoms)))
+            current_index = random.choice(available)
+            used.add(current_index)
+            state["used_indices"] = sorted(used)
+
+        state["current_quote_date"] = today
+        state["current_quote_index"] = current_index
+        save_clone_wars_print_state(state)
+        return current_index
+
+    def start_wisdom_print(index, mark_daily_printed):
+        nonlocal daily_wisdom_thread
+        if daily_wisdom_thread and daily_wisdom_thread.is_alive():
+            daily_wisdom_status.set("Tulostus on jo kaynnissa.")
+            return
+
+        today = datetime.now().date().isoformat()
+        wisdom = daily_wisdoms[index]
+
+        def print_in_background():
+            try:
+                print_receipt(make_clone_wars_receipt(wisdom))
+                if mark_daily_printed:
+                    updated_state = load_clone_wars_print_state()
+                    updated_state["last_printed_date"] = today
+                    save_clone_wars_print_state(updated_state)
+                    root.after(0, daily_wisdom_status.set, "Paivan viisaus tulostettu.")
+                    root.after(0, schedule_daily_wisdom)
+                else:
+                    root.after(0, daily_wisdom_status.set, "Paivan lainaus tulostettu uudelleen.")
+                    root.after(0, schedule_daily_wisdom)
+            except Exception as exc:
+                try:
+                    root.after(0, daily_wisdom_status.set, f"Tulostus epaonnistui: {exc}")
+                    if mark_daily_printed:
+                        root.after(300000, print_daily_wisdom)
+                except tk.TclError:
+                    pass
+
+        daily_wisdom_status.set(
+            "Tulostetaan paivan Clone Wars -viisautta..."
+            if mark_daily_printed
+            else "Tulostetaan paivan lainaus uudelleen..."
+        )
+        daily_wisdom_thread = threading.Thread(target=print_in_background, daemon=True)
+        daily_wisdom_thread.start()
+
+    def print_daily_wisdom():
+        nonlocal daily_schedule_after_id
+        daily_schedule_after_id = None
+        if not daily_wisdom_enabled.get() or not daily_wisdoms:
+            return
+
+        today = datetime.now().date().isoformat()
+        state = load_clone_wars_print_state()
+        if state["last_printed_date"] == today:
+            schedule_daily_wisdom()
+            return
+        index = get_today_wisdom_index(state, today)
+        start_wisdom_print(index, mark_daily_printed=True)
+
+    def print_daily_wisdom_again():
+        if not daily_wisdoms:
+            daily_wisdom_status.set("Lainauslista puuttuu.")
+            return
+        today = datetime.now().date().isoformat()
+        state = load_clone_wars_print_state()
+        index = get_today_wisdom_index(state, today)
+        start_wisdom_print(index, mark_daily_printed=False)
+
+    def toggle_daily_wisdom():
+        state = load_clone_wars_print_state()
+        state["enabled"] = daily_wisdom_enabled.get()
+        save_clone_wars_print_state(state)
+        if daily_wisdom_enabled.get():
+            schedule_daily_wisdom()
+        else:
+            daily_wisdom_status.set("Paivittainen tulostus on pois kaytosta.")
+
+    daily_wisdom_toggle.configure(command=toggle_daily_wisdom)
+
     def on_close():
         save_current_settings()
         google_stop_event.set()
@@ -850,6 +1445,21 @@ def main():
     controls = tk.Frame(frame, bg=INK_DARK)
     controls.grid(row=7, column=0, columnspan=2, sticky="ew", pady=(10, 0))
     controls.columnconfigure(0, weight=1)
+
+    home_button = tk.Button(
+        controls,
+        text="Etusivu",
+        command=lambda: (frame.pack_forget(), hub.pack(fill=tk.BOTH, expand=True)),
+        bg=INK_PANEL_ALT,
+        fg=INK_TEXT,
+        activebackground=INK_PINK,
+        activeforeground=INK_TEXT,
+        relief=tk.FLAT,
+        font=("Consolas", 10, "bold"),
+        padx=12,
+        pady=8,
+    )
+    home_button.grid(row=0, column=1, sticky="e", padx=(0, 10))
 
     status_label = tk.Label(controls, textvariable=status_var, anchor="w")
     status_label.configure(
@@ -870,11 +1480,14 @@ def main():
         padx=12,
         pady=8,
     )
-    print_button.grid(row=0, column=1, sticky="e")
+    print_button.grid(row=0, column=2, sticky="e")
 
     title_entry.focus_set()
+    frame.pack_forget()
+    hub.pack(fill=tk.BOTH, expand=True)
     root.protocol("WM_DELETE_WINDOW", on_close)
     root.after(1000, start_google_monitor)
+    root.after(1200, schedule_daily_wisdom)
     root.mainloop()
 
 

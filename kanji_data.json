@@ -1,0 +1,7400 @@
+[
+  {
+    "kanji": "一",
+    "lesson": "Numerot",
+    "on_readings": [
+      "イチ",
+      "イツ"
+    ],
+    "kun_readings": [
+      "ひと-",
+      "ひと.つ"
+    ],
+    "meanings": [
+      "one",
+      "one radical (no.1)"
+    ],
+    "examples": [
+      {
+        "word": "一々",
+        "reading": "いちいち",
+        "meaning": "one-by-one"
+      },
+      {
+        "word": "一〇",
+        "reading": "じゅう",
+        "meaning": "ten"
+      },
+      {
+        "word": "一つ",
+        "reading": "ひとつ",
+        "meaning": "one"
+      }
+    ]
+  },
+  {
+    "kanji": "二",
+    "lesson": "Numerot",
+    "on_readings": [
+      "ニ",
+      "ジ"
+    ],
+    "kun_readings": [
+      "ふた",
+      "ふた.つ",
+      "ふたたび"
+    ],
+    "meanings": [
+      "two",
+      "two radical (no. 7)"
+    ],
+    "examples": [
+      {
+        "word": "二〇",
+        "reading": "にじゅう",
+        "meaning": "twenty"
+      },
+      {
+        "word": "二つ",
+        "reading": "ふたつ",
+        "meaning": "two"
+      },
+      {
+        "word": "二人",
+        "reading": "ふたり",
+        "meaning": "two persons"
+      }
+    ]
+  },
+  {
+    "kanji": "三",
+    "lesson": "Numerot",
+    "on_readings": [
+      "サン",
+      "ゾウ"
+    ],
+    "kun_readings": [
+      "み",
+      "み.つ",
+      "みっ.つ"
+    ],
+    "meanings": [
+      "three"
+    ],
+    "examples": [
+      {
+        "word": "三つ",
+        "reading": "みっつ",
+        "meaning": "three"
+      },
+      {
+        "word": "三日",
+        "reading": "みっか",
+        "meaning": "3rd day of the month"
+      },
+      {
+        "word": "三流",
+        "reading": "さんりゅう",
+        "meaning": "third-rate"
+      }
+    ]
+  },
+  {
+    "kanji": "四",
+    "lesson": "Numerot",
+    "on_readings": [
+      "シ"
+    ],
+    "kun_readings": [
+      "よ",
+      "よ.つ",
+      "よっ.つ",
+      "よん"
+    ],
+    "meanings": [
+      "four"
+    ],
+    "examples": [
+      {
+        "word": "四つ",
+        "reading": "よっつ",
+        "meaning": "four"
+      },
+      {
+        "word": "四季",
+        "reading": "しき",
+        "meaning": "the four seasons"
+      },
+      {
+        "word": "四方",
+        "reading": "しほう",
+        "meaning": "the four cardinal directions"
+      }
+    ]
+  },
+  {
+    "kanji": "五",
+    "lesson": "Numerot",
+    "on_readings": [
+      "ゴ"
+    ],
+    "kun_readings": [
+      "いつ",
+      "いつ.つ"
+    ],
+    "meanings": [
+      "five"
+    ],
+    "examples": [
+      {
+        "word": "五つ",
+        "reading": "いつつ",
+        "meaning": "five"
+      },
+      {
+        "word": "五分",
+        "reading": "ごぶ",
+        "meaning": "half"
+      },
+      {
+        "word": "五日",
+        "reading": "いつか",
+        "meaning": "5th day of the month"
+      }
+    ]
+  },
+  {
+    "kanji": "六",
+    "lesson": "Numerot",
+    "on_readings": [
+      "ロク",
+      "リク"
+    ],
+    "kun_readings": [
+      "む",
+      "む.つ",
+      "むっ.つ",
+      "むい"
+    ],
+    "meanings": [
+      "six"
+    ],
+    "examples": [
+      {
+        "word": "六つ",
+        "reading": "むっつ",
+        "meaning": "six"
+      },
+      {
+        "word": "六日",
+        "reading": "むいか",
+        "meaning": "6th day of the month"
+      },
+      {
+        "word": "六かしい",
+        "reading": "むずかしい",
+        "meaning": "difficult"
+      }
+    ]
+  },
+  {
+    "kanji": "七",
+    "lesson": "Numerot",
+    "on_readings": [
+      "シチ"
+    ],
+    "kun_readings": [
+      "なな",
+      "なな.つ",
+      "なの"
+    ],
+    "meanings": [
+      "seven"
+    ],
+    "examples": [
+      {
+        "word": "七つ",
+        "reading": "ななつ",
+        "meaning": "seven"
+      },
+      {
+        "word": "七夕",
+        "reading": "たなばた",
+        "meaning": "Star Festival (held in July or August)"
+      },
+      {
+        "word": "七日",
+        "reading": "なのか",
+        "meaning": "7th day of the month"
+      }
+    ]
+  },
+  {
+    "kanji": "八",
+    "lesson": "Numerot",
+    "on_readings": [
+      "ハチ",
+      "ハツ"
+    ],
+    "kun_readings": [
+      "や",
+      "や.つ",
+      "やっ.つ",
+      "よう"
+    ],
+    "meanings": [
+      "eight",
+      "eight radical (no. 12)"
+    ],
+    "examples": [
+      {
+        "word": "八つ",
+        "reading": "やっつ",
+        "meaning": "eight"
+      },
+      {
+        "word": "八日",
+        "reading": "ようか",
+        "meaning": "8th day of the month"
+      },
+      {
+        "word": "お八つ",
+        "reading": "おやつ",
+        "meaning": "between-meal snack"
+      }
+    ]
+  },
+  {
+    "kanji": "九",
+    "lesson": "Numerot",
+    "on_readings": [
+      "キュウ",
+      "ク"
+    ],
+    "kun_readings": [
+      "ここの",
+      "ここの.つ"
+    ],
+    "meanings": [
+      "nine"
+    ],
+    "examples": [
+      {
+        "word": "九つ",
+        "reading": "ここのつ",
+        "meaning": "nine"
+      },
+      {
+        "word": "九日",
+        "reading": "ここのか",
+        "meaning": "9th day of the month"
+      },
+      {
+        "word": "一九",
+        "reading": "じゅうきゅう",
+        "meaning": "nineteen"
+      }
+    ]
+  },
+  {
+    "kanji": "十",
+    "lesson": "Numerot",
+    "on_readings": [
+      "ジュウ",
+      "ジッ",
+      "ジュッ"
+    ],
+    "kun_readings": [
+      "とお",
+      "と",
+      "そ"
+    ],
+    "meanings": [
+      "ten"
+    ],
+    "examples": [
+      {
+        "word": "二十",
+        "reading": "にじゅう",
+        "meaning": "twenty"
+      },
+      {
+        "word": "二十",
+        "reading": "はたち",
+        "meaning": "20 years old"
+      },
+      {
+        "word": "何十",
+        "reading": "なんじゅう",
+        "meaning": "(several) tens"
+      }
+    ]
+  },
+  {
+    "kanji": "人",
+    "lesson": "L1.2",
+    "on_readings": [
+      "ジン",
+      "ニン"
+    ],
+    "kun_readings": [
+      "ひと",
+      "-り",
+      "-と"
+    ],
+    "meanings": [
+      "person"
+    ],
+    "examples": [
+      {
+        "word": "一人",
+        "reading": "ひとり",
+        "meaning": "one person"
+      },
+      {
+        "word": "万人",
+        "reading": "ばんにん",
+        "meaning": "all people"
+      },
+      {
+        "word": "主人",
+        "reading": "あるじ",
+        "meaning": "head (of a household)"
+      }
+    ]
+  },
+  {
+    "kanji": "名",
+    "lesson": "L1.2",
+    "on_readings": [
+      "メイ",
+      "ミョウ"
+    ],
+    "kun_readings": [
+      "な",
+      "-な"
+    ],
+    "meanings": [
+      "name",
+      "noted",
+      "distinguished",
+      "reputation"
+    ],
+    "examples": [
+      {
+        "word": "人名",
+        "reading": "じんめい",
+        "meaning": "person's name"
+      },
+      {
+        "word": "仇名",
+        "reading": "あだな",
+        "meaning": "nickname"
+      },
+      {
+        "word": "仮名",
+        "reading": "かな",
+        "meaning": "kana"
+      }
+    ]
+  },
+  {
+    "kanji": "方",
+    "lesson": "L1.2",
+    "on_readings": [
+      "ホウ"
+    ],
+    "kun_readings": [
+      "かた",
+      "-かた",
+      "-がた"
+    ],
+    "meanings": [
+      "direction",
+      "person",
+      "alternative"
+    ],
+    "examples": [
+      {
+        "word": "一方",
+        "reading": "いっぽう",
+        "meaning": "one (esp. of two)"
+      },
+      {
+        "word": "両方",
+        "reading": "りょうほう",
+        "meaning": "both"
+      },
+      {
+        "word": "仕方",
+        "reading": "しかた",
+        "meaning": "way"
+      }
+    ]
+  },
+  {
+    "kanji": "本",
+    "lesson": "L1.2",
+    "on_readings": [
+      "ホン"
+    ],
+    "kun_readings": [
+      "もと"
+    ],
+    "meanings": [
+      "book",
+      "present",
+      "main",
+      "origin",
+      "true",
+      "real",
+      "counter for long cylindrical things"
+    ],
+    "examples": [
+      {
+        "word": "古本",
+        "reading": "ふるほん",
+        "meaning": "secondhand book"
+      },
+      {
+        "word": "基本",
+        "reading": "きほん",
+        "meaning": "basics"
+      },
+      {
+        "word": "手本",
+        "reading": "てほん",
+        "meaning": "model"
+      }
+    ]
+  },
+  {
+    "kanji": "日",
+    "lesson": "L1.2",
+    "on_readings": [
+      "ニチ",
+      "ジツ"
+    ],
+    "kun_readings": [
+      "ひ",
+      "-び",
+      "-か"
+    ],
+    "meanings": [
+      "day",
+      "sun",
+      "Japan",
+      "counter for days"
+    ],
+    "examples": [
+      {
+        "word": "一日",
+        "reading": "いちにち",
+        "meaning": "one day"
+      },
+      {
+        "word": "一日",
+        "reading": "ついたち",
+        "meaning": "first day of the month"
+      },
+      {
+        "word": "七日",
+        "reading": "なのか",
+        "meaning": "7th day of the month"
+      }
+    ]
+  },
+  {
+    "kanji": "何",
+    "lesson": "L1.2",
+    "on_readings": [
+      "カ"
+    ],
+    "kun_readings": [
+      "なに",
+      "なん",
+      "なに-",
+      "なん-"
+    ],
+    "meanings": [
+      "what"
+    ],
+    "examples": [
+      {
+        "word": "何う",
+        "reading": "どう",
+        "meaning": "how"
+      },
+      {
+        "word": "何か",
+        "reading": "なにか",
+        "meaning": "something"
+      },
+      {
+        "word": "何て",
+        "reading": "なんて",
+        "meaning": "how ...!"
+      }
+    ]
+  },
+  {
+    "kanji": "大",
+    "lesson": "L1.2",
+    "on_readings": [
+      "ダイ",
+      "タイ"
+    ],
+    "kun_readings": [
+      "おお-",
+      "おお.きい",
+      "-おお.いに"
+    ],
+    "meanings": [
+      "large",
+      "big"
+    ],
+    "examples": [
+      {
+        "word": "偉大",
+        "reading": "いだい",
+        "meaning": "great"
+      },
+      {
+        "word": "厖大",
+        "reading": "ぼうだい",
+        "meaning": "huge"
+      },
+      {
+        "word": "増大",
+        "reading": "ぞうだい",
+        "meaning": "enlargement"
+      }
+    ]
+  },
+  {
+    "kanji": "学",
+    "lesson": "L1.2",
+    "on_readings": [
+      "ガク"
+    ],
+    "kun_readings": [
+      "まな.ぶ"
+    ],
+    "meanings": [
+      "study",
+      "learning",
+      "science"
+    ],
+    "examples": [
+      {
+        "word": "中学",
+        "reading": "ちゅうがく",
+        "meaning": "junior high school"
+      },
+      {
+        "word": "休学",
+        "reading": "きゅうがく",
+        "meaning": "temporary absence from school"
+      },
+      {
+        "word": "停学",
+        "reading": "ていがく",
+        "meaning": "suspension from school"
+      }
+    ]
+  },
+  {
+    "kanji": "社",
+    "lesson": "L1.2",
+    "on_readings": [
+      "シャ"
+    ],
+    "kun_readings": [
+      "やしろ"
+    ],
+    "meanings": [
+      "company",
+      "firm",
+      "office",
+      "association",
+      "shrine"
+    ],
+    "examples": [
+      {
+        "word": "会社",
+        "reading": "かいしゃ",
+        "meaning": "company"
+      },
+      {
+        "word": "入社",
+        "reading": "にゅうしゃ",
+        "meaning": "joining a company"
+      },
+      {
+        "word": "商社",
+        "reading": "しょうしゃ",
+        "meaning": "trading company"
+      }
+    ]
+  },
+  {
+    "kanji": "員",
+    "lesson": "L1.2",
+    "on_readings": [
+      "イン"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "employee",
+      "member",
+      "number",
+      "the one in charge"
+    ],
+    "examples": [
+      {
+        "word": "一員",
+        "reading": "いちいん",
+        "meaning": "one person"
+      },
+      {
+        "word": "会員",
+        "reading": "かいいん",
+        "meaning": "member"
+      },
+      {
+        "word": "全員",
+        "reading": "ぜんいん",
+        "meaning": "all members"
+      }
+    ]
+  },
+  {
+    "kanji": "会",
+    "lesson": "L1.2",
+    "on_readings": [
+      "カイ",
+      "エ"
+    ],
+    "kun_readings": [
+      "あ.う",
+      "あ.わせる",
+      "あつ.まる"
+    ],
+    "meanings": [
+      "meeting",
+      "meet",
+      "party",
+      "association",
+      "interview",
+      "join"
+    ],
+    "examples": [
+      {
+        "word": "会う",
+        "reading": "あう",
+        "meaning": "to meet"
+      },
+      {
+        "word": "会合",
+        "reading": "かいごう",
+        "meaning": "meeting"
+      },
+      {
+        "word": "会員",
+        "reading": "かいいん",
+        "meaning": "member"
+      }
+    ]
+  },
+  {
+    "kanji": "先",
+    "lesson": "L1.2",
+    "on_readings": [
+      "セン"
+    ],
+    "kun_readings": [
+      "さき",
+      "ま.ず"
+    ],
+    "meanings": [
+      "before",
+      "ahead",
+      "previous",
+      "future",
+      "precedence"
+    ],
+    "examples": [
+      {
+        "word": "一先",
+        "reading": "ひとまず",
+        "meaning": "for now"
+      },
+      {
+        "word": "優先",
+        "reading": "ゆうせん",
+        "meaning": "preference"
+      },
+      {
+        "word": "先き",
+        "reading": "さき",
+        "meaning": "point"
+      }
+    ]
+  },
+  {
+    "kanji": "生",
+    "lesson": "L1.2",
+    "on_readings": [
+      "セイ",
+      "ショウ"
+    ],
+    "kun_readings": [
+      "い.きる",
+      "い.かす",
+      "い.ける",
+      "う.まれる",
+      "うま.れる",
+      "う.まれ",
+      "うまれ",
+      "う.む",
+      "お.う",
+      "は.える",
+      "は.やす",
+      "き",
+      "なま",
+      "なま-",
+      "な.る",
+      "な.す",
+      "む.す",
+      "-う"
+    ],
+    "meanings": [
+      "life",
+      "genuine",
+      "birth"
+    ],
+    "examples": [
+      {
+        "word": "一生",
+        "reading": "いっしょう",
+        "meaning": "whole life"
+      },
+      {
+        "word": "人生",
+        "reading": "じんせい",
+        "meaning": "(one's) life"
+      },
+      {
+        "word": "先生",
+        "reading": "せんせい",
+        "meaning": "teacher"
+      }
+    ]
+  },
+  {
+    "kanji": "行",
+    "lesson": "L1.2",
+    "on_readings": [
+      "コウ",
+      "ギョウ",
+      "アン"
+    ],
+    "kun_readings": [
+      "い.く",
+      "ゆ.く",
+      "-ゆ.き",
+      "-ゆき",
+      "-い.き",
+      "-いき",
+      "おこな.う",
+      "おこ.なう"
+    ],
+    "meanings": [
+      "going",
+      "journey",
+      "carry out",
+      "conduct",
+      "act",
+      "line",
+      "row",
+      "bank"
+    ],
+    "examples": [
+      {
+        "word": "一行",
+        "reading": "いっこう",
+        "meaning": "party"
+      },
+      {
+        "word": "並行",
+        "reading": "へいこう",
+        "meaning": "going side-by-side"
+      },
+      {
+        "word": "代行",
+        "reading": "だいこう",
+        "meaning": "acting as agent for"
+      }
+    ]
+  },
+  {
+    "kanji": "来",
+    "lesson": "L1.2",
+    "on_readings": [
+      "ライ",
+      "タイ"
+    ],
+    "kun_readings": [
+      "く.る",
+      "きた.る",
+      "きた.す",
+      "き.たす",
+      "き.たる",
+      "き",
+      "こ"
+    ],
+    "meanings": [
+      "come",
+      "due",
+      "next",
+      "cause",
+      "become"
+    ],
+    "examples": [
+      {
+        "word": "以来",
+        "reading": "いらい",
+        "meaning": "since"
+      },
+      {
+        "word": "元来",
+        "reading": "がんらい",
+        "meaning": "originally"
+      },
+      {
+        "word": "到来",
+        "reading": "とうらい",
+        "meaning": "arrival"
+      }
+    ]
+  },
+  {
+    "kanji": "車",
+    "lesson": "L1.2",
+    "on_readings": [
+      "シャ"
+    ],
+    "kun_readings": [
+      "くるま"
+    ],
+    "meanings": [
+      "car"
+    ],
+    "examples": [
+      {
+        "word": "下車",
+        "reading": "げしゃ",
+        "meaning": "alighting (from a train, bus, etc.)"
+      },
+      {
+        "word": "乗車",
+        "reading": "じょうしゃ",
+        "meaning": "boarding (a train, bus, etc.)"
+      },
+      {
+        "word": "停車",
+        "reading": "ていしゃ",
+        "meaning": "stopping (of a train, car, etc.)"
+      }
+    ]
+  },
+  {
+    "kanji": "百",
+    "lesson": "L3.4",
+    "on_readings": [
+      "ヒャク",
+      "ビャク"
+    ],
+    "kun_readings": [
+      "もも"
+    ],
+    "meanings": [
+      "hundred"
+    ],
+    "examples": [
+      {
+        "word": "何百",
+        "reading": "なんびゃく",
+        "meaning": "hundreds"
+      },
+      {
+        "word": "百姓",
+        "reading": "ひゃくしょう",
+        "meaning": "farmer"
+      },
+      {
+        "word": "八百屋",
+        "reading": "やおや",
+        "meaning": "greengrocer"
+      }
+    ]
+  },
+  {
+    "kanji": "千",
+    "lesson": "L3.4",
+    "on_readings": [
+      "セン"
+    ],
+    "kun_readings": [
+      "ち"
+    ],
+    "meanings": [
+      "thousand"
+    ],
+    "examples": [
+      {
+        "word": "何千",
+        "reading": "なんぜん",
+        "meaning": "many thousands"
+      },
+      {
+        "word": "千切る",
+        "reading": "ちぎる",
+        "meaning": "to tear to pieces"
+      },
+      {
+        "word": "千切れる",
+        "reading": "ちぎれる",
+        "meaning": "to be torn off"
+      }
+    ]
+  },
+  {
+    "kanji": "万",
+    "lesson": "L3.4",
+    "on_readings": [
+      "マン",
+      "バン"
+    ],
+    "kun_readings": [
+      "よろず"
+    ],
+    "meanings": [
+      "ten thousand",
+      "10,000"
+    ],
+    "examples": [
+      {
+        "word": "万一",
+        "reading": "まんいち",
+        "meaning": "(unlikely event of) emergency"
+      },
+      {
+        "word": "万事",
+        "reading": "ばんじ",
+        "meaning": "all"
+      },
+      {
+        "word": "万人",
+        "reading": "ばんにん",
+        "meaning": "all people"
+      }
+    ]
+  },
+  {
+    "kanji": "円",
+    "lesson": "L3.4",
+    "on_readings": [
+      "エン"
+    ],
+    "kun_readings": [
+      "まる.い",
+      "まる",
+      "まど",
+      "まど.か",
+      "まろ.やか"
+    ],
+    "meanings": [
+      "circle",
+      "yen",
+      "round"
+    ],
+    "examples": [
+      {
+        "word": "一円",
+        "reading": "いちえん",
+        "meaning": "one yen"
+      },
+      {
+        "word": "円い",
+        "reading": "まるい",
+        "meaning": "round"
+      },
+      {
+        "word": "円み",
+        "reading": "まるみ",
+        "meaning": "roundness"
+      }
+    ]
+  },
+  {
+    "kanji": "毎",
+    "lesson": "L3.4",
+    "on_readings": [
+      "マイ"
+    ],
+    "kun_readings": [
+      "ごと",
+      "-ごと.に"
+    ],
+    "meanings": [
+      "every"
+    ],
+    "examples": [
+      {
+        "word": "毎に",
+        "reading": "ごとに",
+        "meaning": "one by one"
+      },
+      {
+        "word": "毎年",
+        "reading": "まいとし",
+        "meaning": "every year"
+      },
+      {
+        "word": "毎度",
+        "reading": "まいど",
+        "meaning": "each time"
+      }
+    ]
+  },
+  {
+    "kanji": "時",
+    "lesson": "L3.4",
+    "on_readings": [
+      "ジ"
+    ],
+    "kun_readings": [
+      "とき",
+      "-どき"
+    ],
+    "meanings": [
+      "time",
+      "hour"
+    ],
+    "examples": [
+      {
+        "word": "一時",
+        "reading": "いちじ",
+        "meaning": "one o'clock"
+      },
+      {
+        "word": "一時",
+        "reading": "ひととき",
+        "meaning": "a (short) time"
+      },
+      {
+        "word": "何時",
+        "reading": "いつ",
+        "meaning": "when"
+      }
+    ]
+  },
+  {
+    "kanji": "分",
+    "lesson": "L3.4",
+    "on_readings": [
+      "ブン",
+      "フン",
+      "ブ"
+    ],
+    "kun_readings": [
+      "わ.ける",
+      "わ.け",
+      "わ.かれる",
+      "わ.かる",
+      "わ.かつ"
+    ],
+    "meanings": [
+      "part",
+      "minute of time",
+      "segment",
+      "share",
+      "degree",
+      "one's lot",
+      "duty",
+      "understand",
+      "know",
+      "rate",
+      "1%",
+      "chances",
+      "shaku/100"
+    ],
+    "examples": [
+      {
+        "word": "五分",
+        "reading": "ごぶ",
+        "meaning": "half"
+      },
+      {
+        "word": "何分",
+        "reading": "なにぶん",
+        "meaning": "some"
+      },
+      {
+        "word": "余分",
+        "reading": "よぶん",
+        "meaning": "extra"
+      }
+    ]
+  },
+  {
+    "kanji": "半",
+    "lesson": "L3.4",
+    "on_readings": [
+      "ハン"
+    ],
+    "kun_readings": [
+      "なか.ば"
+    ],
+    "meanings": [
+      "half",
+      "middle",
+      "odd number",
+      "semi-",
+      "part-"
+    ],
+    "examples": [
+      {
+        "word": "前半",
+        "reading": "ぜんはん",
+        "meaning": "first half"
+      },
+      {
+        "word": "半ば",
+        "reading": "なかば",
+        "meaning": "middle"
+      },
+      {
+        "word": "半分",
+        "reading": "はんぶん",
+        "meaning": "half"
+      }
+    ]
+  },
+  {
+    "kanji": "国",
+    "lesson": "L3.4",
+    "on_readings": [
+      "コク"
+    ],
+    "kun_readings": [
+      "くに"
+    ],
+    "meanings": [
+      "country"
+    ],
+    "examples": [
+      {
+        "word": "入国",
+        "reading": "にゅうこく",
+        "meaning": "entry into a country"
+      },
+      {
+        "word": "全国",
+        "reading": "ぜんこく",
+        "meaning": "the whole country"
+      },
+      {
+        "word": "出国",
+        "reading": "しゅっこく",
+        "meaning": "departure from a country"
+      }
+    ]
+  },
+  {
+    "kanji": "月",
+    "lesson": "L3.4",
+    "on_readings": [
+      "ゲツ",
+      "ガツ"
+    ],
+    "kun_readings": [
+      "つき"
+    ],
+    "meanings": [
+      "month",
+      "moon"
+    ],
+    "examples": [
+      {
+        "word": "今月",
+        "reading": "こんげつ",
+        "meaning": "this month"
+      },
+      {
+        "word": "來月",
+        "reading": "らいげつ",
+        "meaning": "next month"
+      },
+      {
+        "word": "先月",
+        "reading": "せんげつ",
+        "meaning": "last month"
+      }
+    ]
+  },
+  {
+    "kanji": "火",
+    "lesson": "L3.4",
+    "on_readings": [
+      "カ"
+    ],
+    "kun_readings": [
+      "ひ",
+      "-び",
+      "ほ-"
+    ],
+    "meanings": [
+      "fire"
+    ],
+    "examples": [
+      {
+        "word": "噴火",
+        "reading": "ふんか",
+        "meaning": "eruption"
+      },
+      {
+        "word": "小火",
+        "reading": "ボヤ",
+        "meaning": "small fire"
+      },
+      {
+        "word": "放火",
+        "reading": "ほうか",
+        "meaning": "arson"
+      }
+    ]
+  },
+  {
+    "kanji": "水",
+    "lesson": "L3.4",
+    "on_readings": [
+      "スイ"
+    ],
+    "kun_readings": [
+      "みず",
+      "みず-"
+    ],
+    "meanings": [
+      "water"
+    ],
+    "examples": [
+      {
+        "word": "下水",
+        "reading": "げすい",
+        "meaning": "drainage"
+      },
+      {
+        "word": "冷水",
+        "reading": "れいすい",
+        "meaning": "cold water"
+      },
+      {
+        "word": "噴水",
+        "reading": "ふんすい",
+        "meaning": "water fountain"
+      }
+    ]
+  },
+  {
+    "kanji": "木",
+    "lesson": "L3.4",
+    "on_readings": [
+      "ボク",
+      "モク"
+    ],
+    "kun_readings": [
+      "き",
+      "こ-"
+    ],
+    "meanings": [
+      "tree",
+      "wood"
+    ],
+    "examples": [
+      {
+        "word": "並木",
+        "reading": "なみき",
+        "meaning": "roadside trees"
+      },
+      {
+        "word": "定木",
+        "reading": "じょうぎ",
+        "meaning": "(measuring) ruler"
+      },
+      {
+        "word": "木曜",
+        "reading": "もくよう",
+        "meaning": "Thursday"
+      }
+    ]
+  },
+  {
+    "kanji": "金",
+    "lesson": "L3.4",
+    "on_readings": [
+      "キン",
+      "コン",
+      "ゴン"
+    ],
+    "kun_readings": [
+      "かね",
+      "かな-",
+      "-がね"
+    ],
+    "meanings": [
+      "gold"
+    ],
+    "examples": [
+      {
+        "word": "お金",
+        "reading": "おかね",
+        "meaning": "money"
+      },
+      {
+        "word": "代金",
+        "reading": "だいきん",
+        "meaning": "price"
+      },
+      {
+        "word": "借金",
+        "reading": "しゃっきん",
+        "meaning": "debt"
+      }
+    ]
+  },
+  {
+    "kanji": "土",
+    "lesson": "L3.4",
+    "on_readings": [
+      "ド",
+      "ト"
+    ],
+    "kun_readings": [
+      "つち"
+    ],
+    "meanings": [
+      "soil",
+      "earth",
+      "ground",
+      "Turkey"
+    ],
+    "examples": [
+      {
+        "word": "国土",
+        "reading": "こくど",
+        "meaning": "country"
+      },
+      {
+        "word": "土台",
+        "reading": "どだい",
+        "meaning": "foundation"
+      },
+      {
+        "word": "土圭",
+        "reading": "とけい",
+        "meaning": "clock"
+      }
+    ]
+  },
+  {
+    "kanji": "書",
+    "lesson": "L3.4",
+    "on_readings": [
+      "ショ"
+    ],
+    "kun_readings": [
+      "か.く",
+      "-が.き",
+      "-がき"
+    ],
+    "meanings": [
+      "write"
+    ],
+    "examples": [
+      {
+        "word": "原書",
+        "reading": "げんしょ",
+        "meaning": "original document (not a copy or adaptation)"
+      },
+      {
+        "word": "図書",
+        "reading": "としょ",
+        "meaning": "books"
+      },
+      {
+        "word": "後書",
+        "reading": "あとがき",
+        "meaning": "afterword"
+      }
+    ]
+  },
+  {
+    "kanji": "友",
+    "lesson": "L5.6",
+    "on_readings": [
+      "ユウ"
+    ],
+    "kun_readings": [
+      "とも"
+    ],
+    "meanings": [
+      "friend"
+    ],
+    "examples": [
+      {
+        "word": "友人",
+        "reading": "ゆうじん",
+        "meaning": "friend"
+      },
+      {
+        "word": "友好",
+        "reading": "ゆうこう",
+        "meaning": "friendship"
+      },
+      {
+        "word": "友情",
+        "reading": "ゆうじょう",
+        "meaning": "friendship"
+      }
+    ]
+  },
+  {
+    "kanji": "年",
+    "lesson": "L5.6",
+    "on_readings": [
+      "ネン"
+    ],
+    "kun_readings": [
+      "とし"
+    ],
+    "meanings": [
+      "year",
+      "counter for years"
+    ],
+    "examples": [
+      {
+        "word": "中年",
+        "reading": "ちゅうねん",
+        "meaning": "middle-age"
+      },
+      {
+        "word": "今年",
+        "reading": "ことし",
+        "meaning": "this year"
+      },
+      {
+        "word": "來年",
+        "reading": "らいねん",
+        "meaning": "next year"
+      }
+    ]
+  },
+  {
+    "kanji": "今",
+    "lesson": "L5.6",
+    "on_readings": [
+      "コン",
+      "キン"
+    ],
+    "kun_readings": [
+      "いま"
+    ],
+    "meanings": [
+      "now"
+    ],
+    "examples": [
+      {
+        "word": "今に",
+        "reading": "いまに",
+        "meaning": "before long"
+      },
+      {
+        "word": "今回",
+        "reading": "こんかい",
+        "meaning": "this time"
+      },
+      {
+        "word": "今夜",
+        "reading": "こんや",
+        "meaning": "this evening"
+      }
+    ]
+  },
+  {
+    "kanji": "週",
+    "lesson": "L5.6",
+    "on_readings": [
+      "シュウ"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "week"
+    ],
+    "examples": [
+      {
+        "word": "今週",
+        "reading": "こんしゅう",
+        "meaning": "this week"
+      },
+      {
+        "word": "先週",
+        "reading": "せんしゅう",
+        "meaning": "last week"
+      },
+      {
+        "word": "来週",
+        "reading": "らいしゅう",
+        "meaning": "next week"
+      }
+    ]
+  },
+  {
+    "kanji": "休",
+    "lesson": "L5.6",
+    "on_readings": [
+      "キュウ"
+    ],
+    "kun_readings": [
+      "やす.む",
+      "やす.まる",
+      "やす.める"
+    ],
+    "meanings": [
+      "rest",
+      "day off",
+      "retire",
+      "sleep"
+    ],
+    "examples": [
+      {
+        "word": "休み",
+        "reading": "やすみ",
+        "meaning": "rest"
+      },
+      {
+        "word": "休む",
+        "reading": "やすむ",
+        "meaning": "to be absent"
+      },
+      {
+        "word": "休学",
+        "reading": "きゅうがく",
+        "meaning": "temporary absence from school"
+      }
+    ]
+  },
+  {
+    "kanji": "前",
+    "lesson": "L5.6",
+    "on_readings": [
+      "ゼン"
+    ],
+    "kun_readings": [
+      "まえ",
+      "-まえ"
+    ],
+    "meanings": [
+      "in front",
+      "before"
+    ],
+    "examples": [
+      {
+        "word": "お前",
+        "reading": "おまえ",
+        "meaning": "you"
+      },
+      {
+        "word": "人前",
+        "reading": "にんまえ",
+        "meaning": "portion of food"
+      },
+      {
+        "word": "人前",
+        "reading": "ひとまえ",
+        "meaning": "presence of other people"
+      }
+    ]
+  },
+  {
+    "kanji": "午",
+    "lesson": "L5.6",
+    "on_readings": [
+      "ゴ"
+    ],
+    "kun_readings": [
+      "うま"
+    ],
+    "meanings": [
+      "noon",
+      "sign of the horse",
+      "11AM-1PM",
+      "seventh sign of Chinese zodiac"
+    ],
+    "examples": [
+      {
+        "word": "午前",
+        "reading": "ごぜん",
+        "meaning": "morning"
+      },
+      {
+        "word": "午后",
+        "reading": "ごご",
+        "meaning": "afternoon"
+      },
+      {
+        "word": "午後",
+        "reading": "ごご",
+        "meaning": "afternoon"
+      }
+    ]
+  },
+  {
+    "kanji": "後",
+    "lesson": "L5.6",
+    "on_readings": [
+      "ゴ",
+      "コウ"
+    ],
+    "kun_readings": [
+      "のち",
+      "うし.ろ",
+      "うしろ",
+      "あと",
+      "おく.れる"
+    ],
+    "meanings": [
+      "behind",
+      "back",
+      "later"
+    ],
+    "examples": [
+      {
+        "word": "今後",
+        "reading": "こんご",
+        "meaning": "from now on"
+      },
+      {
+        "word": "以後",
+        "reading": "いご",
+        "meaning": "after this"
+      },
+      {
+        "word": "前後",
+        "reading": "ぜんご",
+        "meaning": "front and rear"
+      }
+    ]
+  },
+  {
+    "kanji": "校",
+    "lesson": "L5.6",
+    "on_readings": [
+      "コウ",
+      "キョウ"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "exam",
+      "school",
+      "printing",
+      "proof",
+      "correction"
+    ],
+    "examples": [
+      {
+        "word": "休校",
+        "reading": "きゅうこう",
+        "meaning": "(temporary) closure of school"
+      },
+      {
+        "word": "学校",
+        "reading": "がっこう",
+        "meaning": "school"
+      },
+      {
+        "word": "學校",
+        "reading": "がっこう",
+        "meaning": "school"
+      }
+    ]
+  },
+  {
+    "kanji": "帰",
+    "lesson": "L5.6",
+    "on_readings": [
+      "キ"
+    ],
+    "kun_readings": [
+      "かえ.る",
+      "かえ.す",
+      "おく.る",
+      "とつ.ぐ"
+    ],
+    "meanings": [
+      "homecoming",
+      "arrive at",
+      "lead to",
+      "result in"
+    ],
+    "examples": [
+      {
+        "word": "回帰",
+        "reading": "かいき",
+        "meaning": "return (to)"
+      },
+      {
+        "word": "帰す",
+        "reading": "かえす",
+        "meaning": "to send (someone) back"
+      },
+      {
+        "word": "帰り",
+        "reading": "かえり",
+        "meaning": "return"
+      }
+    ]
+  },
+  {
+    "kanji": "見",
+    "lesson": "L5.6",
+    "on_readings": [
+      "ケン"
+    ],
+    "kun_readings": [
+      "み.る",
+      "み.える",
+      "み.せる"
+    ],
+    "meanings": [
+      "see",
+      "hopes",
+      "chances",
+      "idea",
+      "opinion",
+      "look at",
+      "visible"
+    ],
+    "examples": [
+      {
+        "word": "一見",
+        "reading": "いっけん",
+        "meaning": "look"
+      },
+      {
+        "word": "下見",
+        "reading": "したみ",
+        "meaning": "preliminary inspection"
+      },
+      {
+        "word": "会見",
+        "reading": "かいけん",
+        "meaning": "interview"
+      }
+    ]
+  },
+  {
+    "kanji": "聞",
+    "lesson": "L5.6",
+    "on_readings": [
+      "ブン",
+      "モン"
+    ],
+    "kun_readings": [
+      "き.く",
+      "き.こえる"
+    ],
+    "meanings": [
+      "hear",
+      "ask",
+      "listen"
+    ],
+    "examples": [
+      {
+        "word": "新聞",
+        "reading": "しんぶん",
+        "meaning": "newspaper"
+      },
+      {
+        "word": "聞く",
+        "reading": "きく",
+        "meaning": "to hear"
+      },
+      {
+        "word": "聞手",
+        "reading": "ききて",
+        "meaning": "hearer"
+      }
+    ]
+  },
+  {
+    "kanji": "読",
+    "lesson": "L5.6",
+    "on_readings": [
+      "ドク",
+      "トク",
+      "トウ"
+    ],
+    "kun_readings": [
+      "よ.む",
+      "-よ.み"
+    ],
+    "meanings": [
+      "read"
+    ],
+    "examples": [
+      {
+        "word": "必読",
+        "reading": "ひつどく",
+        "meaning": "must-read"
+      },
+      {
+        "word": "愛読",
+        "reading": "あいどく",
+        "meaning": "reading with pleasure"
+      },
+      {
+        "word": "朗読",
+        "reading": "ろうどく",
+        "meaning": "reading aloud"
+      }
+    ]
+  },
+  {
+    "kanji": "食",
+    "lesson": "L5.6",
+    "on_readings": [
+      "ショク",
+      "ジキ"
+    ],
+    "kun_readings": [
+      "く.う",
+      "く.らう",
+      "た.べる",
+      "は.む"
+    ],
+    "meanings": [
+      "eat",
+      "food"
+    ],
+    "examples": [
+      {
+        "word": "主食",
+        "reading": "しゅしょく",
+        "meaning": "staple food"
+      },
+      {
+        "word": "乞食",
+        "reading": "こじき",
+        "meaning": "beggar"
+      },
+      {
+        "word": "会食",
+        "reading": "かいしょく",
+        "meaning": "eating together"
+      }
+    ]
+  },
+  {
+    "kanji": "飲",
+    "lesson": "L5.6",
+    "on_readings": [
+      "イン",
+      "オン"
+    ],
+    "kun_readings": [
+      "の.む",
+      "-の.み"
+    ],
+    "meanings": [
+      "drink",
+      "smoke",
+      "take"
+    ],
+    "examples": [
+      {
+        "word": "湯飲",
+        "reading": "ゆのみ",
+        "meaning": "teacup"
+      },
+      {
+        "word": "飲む",
+        "reading": "のむ",
+        "meaning": "to drink"
+      },
+      {
+        "word": "飲水",
+        "reading": "のみみず",
+        "meaning": "drinking water"
+      }
+    ]
+  },
+  {
+    "kanji": "買",
+    "lesson": "L5.6",
+    "on_readings": [
+      "バイ"
+    ],
+    "kun_readings": [
+      "か.う"
+    ],
+    "meanings": [
+      "buy"
+    ],
+    "examples": [
+      {
+        "word": "仲買",
+        "reading": "なかがい",
+        "meaning": "brokerage"
+      },
+      {
+        "word": "売買",
+        "reading": "ばいばい",
+        "meaning": "trade"
+      },
+      {
+        "word": "買う",
+        "reading": "かう",
+        "meaning": "to buy"
+      }
+    ]
+  },
+  {
+    "kanji": "母",
+    "lesson": "L7.8",
+    "on_readings": [
+      "ボ"
+    ],
+    "kun_readings": [
+      "はは",
+      "も"
+    ],
+    "meanings": [
+      "mother"
+    ],
+    "examples": [
+      {
+        "word": "お母",
+        "reading": "おふくろ",
+        "meaning": "(one's) mother"
+      },
+      {
+        "word": "伯母",
+        "reading": "おば",
+        "meaning": "aunt"
+      },
+      {
+        "word": "分母",
+        "reading": "ぶんぼ",
+        "meaning": "denominator"
+      }
+    ]
+  },
+  {
+    "kanji": "父",
+    "lesson": "L7.8",
+    "on_readings": [
+      "フ"
+    ],
+    "kun_readings": [
+      "ちち"
+    ],
+    "meanings": [
+      "father"
+    ],
+    "examples": [
+      {
+        "word": "伯父",
+        "reading": "おじ",
+        "meaning": "uncle"
+      },
+      {
+        "word": "叔父",
+        "reading": "おじ",
+        "meaning": "uncle"
+      },
+      {
+        "word": "父兄",
+        "reading": "ふけい",
+        "meaning": "guardians"
+      }
+    ]
+  },
+  {
+    "kanji": "物",
+    "lesson": "L7.8",
+    "on_readings": [
+      "ブツ",
+      "モツ"
+    ],
+    "kun_readings": [
+      "もの",
+      "もの-"
+    ],
+    "meanings": [
+      "thing",
+      "object",
+      "matter"
+    ],
+    "examples": [
+      {
+        "word": "乗物",
+        "reading": "のりもの",
+        "meaning": "vehicle"
+      },
+      {
+        "word": "乾物",
+        "reading": "かんぶつ",
+        "meaning": "dry provisions"
+      },
+      {
+        "word": "人物",
+        "reading": "じんぶつ",
+        "meaning": "person"
+      }
+    ]
+  },
+  {
+    "kanji": "朝",
+    "lesson": "L7.8",
+    "on_readings": [
+      "チョウ"
+    ],
+    "kun_readings": [
+      "あさ"
+    ],
+    "meanings": [
+      "morning",
+      "dynasty",
+      "regime",
+      "epoch",
+      "period",
+      "(North) Korea"
+    ],
+    "examples": [
+      {
+        "word": "今朝",
+        "reading": "けさ",
+        "meaning": "this morning"
+      },
+      {
+        "word": "早朝",
+        "reading": "そうちょう",
+        "meaning": "early morning"
+      },
+      {
+        "word": "明朝",
+        "reading": "みょうちょう",
+        "meaning": "tomorrow morning"
+      }
+    ]
+  },
+  {
+    "kanji": "昼",
+    "lesson": "L7.8",
+    "on_readings": [
+      "チュウ"
+    ],
+    "kun_readings": [
+      "ひる"
+    ],
+    "meanings": [
+      "daytime",
+      "noon"
+    ],
+    "examples": [
+      {
+        "word": "昼前",
+        "reading": "ひるまえ",
+        "meaning": "morning"
+      },
+      {
+        "word": "昼夜",
+        "reading": "ちゅうや",
+        "meaning": "day and night"
+      },
+      {
+        "word": "昼寐",
+        "reading": "ひるね",
+        "meaning": "(afternoon) nap"
+      }
+    ]
+  },
+  {
+    "kanji": "夜",
+    "lesson": "L7.8",
+    "on_readings": [
+      "ヤ"
+    ],
+    "kun_readings": [
+      "よ",
+      "よる"
+    ],
+    "meanings": [
+      "night",
+      "evening"
+    ],
+    "examples": [
+      {
+        "word": "今夜",
+        "reading": "こんや",
+        "meaning": "this evening"
+      },
+      {
+        "word": "前夜",
+        "reading": "ぜんや",
+        "meaning": "last night"
+      },
+      {
+        "word": "夜中",
+        "reading": "よなか",
+        "meaning": "middle of the night"
+      }
+    ]
+  },
+  {
+    "kanji": "晩",
+    "lesson": "L7.8",
+    "on_readings": [
+      "バン"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "nightfall",
+      "night"
+    ],
+    "examples": [
+      {
+        "word": "今晩",
+        "reading": "こんばん",
+        "meaning": "tonight"
+      },
+      {
+        "word": "明晩",
+        "reading": "みょうばん",
+        "meaning": "tomorrow evening"
+      },
+      {
+        "word": "昨晩",
+        "reading": "さくばん",
+        "meaning": "last night"
+      }
+    ]
+  },
+  {
+    "kanji": "町",
+    "lesson": "L7.8",
+    "on_readings": [
+      "チョウ"
+    ],
+    "kun_readings": [
+      "まち"
+    ],
+    "meanings": [
+      "town",
+      "village",
+      "block",
+      "street"
+    ],
+    "examples": [
+      {
+        "word": "下町",
+        "reading": "したまち",
+        "meaning": "low-lying part of a city (usu. containing shops, factories, etc.)"
+      },
+      {
+        "word": "町並",
+        "reading": "まちなみ",
+        "meaning": "townscape"
+      },
+      {
+        "word": "町中",
+        "reading": "まちなか",
+        "meaning": "downtown"
+      }
+    ]
+  },
+  {
+    "kanji": "山",
+    "lesson": "L7.8",
+    "on_readings": [
+      "サン",
+      "セン"
+    ],
+    "kun_readings": [
+      "やま"
+    ],
+    "meanings": [
+      "mountain"
+    ],
+    "examples": [
+      {
+        "word": "山林",
+        "reading": "さんりん",
+        "meaning": "mountain forest"
+      },
+      {
+        "word": "山積",
+        "reading": "さんせき",
+        "meaning": "piling up"
+      },
+      {
+        "word": "山脈",
+        "reading": "さんみゃく",
+        "meaning": "mountain range"
+      }
+    ]
+  },
+  {
+    "kanji": "白",
+    "lesson": "L7.8",
+    "on_readings": [
+      "ハク",
+      "ビャク"
+    ],
+    "kun_readings": [
+      "しろ",
+      "しら-",
+      "しろ.い"
+    ],
+    "meanings": [
+      "white"
+    ],
+    "examples": [
+      {
+        "word": "告白",
+        "reading": "こくはく",
+        "meaning": "confession (to a crime, wrongdoing, etc.)"
+      },
+      {
+        "word": "明白",
+        "reading": "めいはく",
+        "meaning": "obvious"
+      },
+      {
+        "word": "潔白",
+        "reading": "けっぱく",
+        "meaning": "innocence"
+      }
+    ]
+  },
+  {
+    "kanji": "赤",
+    "lesson": "L7.8",
+    "on_readings": [
+      "セキ",
+      "シャク"
+    ],
+    "kun_readings": [
+      "あか",
+      "あか-",
+      "あか.い",
+      "あか.らむ",
+      "あか.らめる"
+    ],
+    "meanings": [
+      "red"
+    ],
+    "examples": [
+      {
+        "word": "真赤",
+        "reading": "まっか",
+        "meaning": "bright red"
+      },
+      {
+        "word": "赤い",
+        "reading": "あかい",
+        "meaning": "red"
+      },
+      {
+        "word": "赤字",
+        "reading": "あかじ",
+        "meaning": "(being in) the red"
+      }
+    ]
+  },
+  {
+    "kanji": "青",
+    "lesson": "L7.8",
+    "on_readings": [
+      "セイ",
+      "ショウ"
+    ],
+    "kun_readings": [
+      "あお",
+      "あお-",
+      "あお.い"
+    ],
+    "meanings": [
+      "blue",
+      "green"
+    ],
+    "examples": [
+      {
+        "word": "真青",
+        "reading": "まっさお",
+        "meaning": "deep blue"
+      },
+      {
+        "word": "青い",
+        "reading": "あおい",
+        "meaning": "blue"
+      },
+      {
+        "word": "青年",
+        "reading": "せいねん",
+        "meaning": "youth"
+      }
+    ]
+  },
+  {
+    "kanji": "黒",
+    "lesson": "L7.8",
+    "on_readings": [
+      "コク"
+    ],
+    "kun_readings": [
+      "くろ",
+      "くろ.ずむ",
+      "くろ.い"
+    ],
+    "meanings": [
+      "black"
+    ],
+    "examples": [
+      {
+        "word": "真黒",
+        "reading": "まっくろ",
+        "meaning": "pitch-black"
+      },
+      {
+        "word": "黒い",
+        "reading": "くろい",
+        "meaning": "black"
+      },
+      {
+        "word": "黒人",
+        "reading": "くろうと",
+        "meaning": "expert"
+      }
+    ]
+  },
+  {
+    "kanji": "安",
+    "lesson": "L7.8",
+    "on_readings": [
+      "アン"
+    ],
+    "kun_readings": [
+      "やす.い",
+      "やす.まる",
+      "やす",
+      "やす.らか"
+    ],
+    "meanings": [
+      "relax",
+      "cheap",
+      "low",
+      "quiet",
+      "rested",
+      "contented",
+      "peaceful"
+    ],
+    "examples": [
+      {
+        "word": "不安",
+        "reading": "ふあん",
+        "meaning": "anxiety"
+      },
+      {
+        "word": "保安",
+        "reading": "ほあん",
+        "meaning": "peace preservation"
+      },
+      {
+        "word": "円安",
+        "reading": "えんやす",
+        "meaning": "depreciation of the yen"
+      }
+    ]
+  },
+  {
+    "kanji": "高",
+    "lesson": "L7.8",
+    "on_readings": [
+      "コウ"
+    ],
+    "kun_readings": [
+      "たか.い",
+      "たか",
+      "-だか",
+      "たか.まる",
+      "たか.める"
+    ],
+    "meanings": [
+      "tall",
+      "high",
+      "expensive"
+    ],
+    "examples": [
+      {
+        "word": "円高",
+        "reading": "えんだか",
+        "meaning": "appreciation of the yen"
+      },
+      {
+        "word": "最高",
+        "reading": "さいこう",
+        "meaning": "best"
+      },
+      {
+        "word": "残高",
+        "reading": "ざんだか",
+        "meaning": "(bank) balance"
+      }
+    ]
+  },
+  {
+    "kanji": "小",
+    "lesson": "L7.8",
+    "on_readings": [
+      "ショウ"
+    ],
+    "kun_readings": [
+      "ちい.さい",
+      "こ-",
+      "お-",
+      "さ-"
+    ],
+    "meanings": [
+      "little",
+      "small"
+    ],
+    "examples": [
+      {
+        "word": "大小",
+        "reading": "だいしょう",
+        "meaning": "size"
+      },
+      {
+        "word": "小々",
+        "reading": "しょうしょう",
+        "meaning": "a little"
+      },
+      {
+        "word": "小人",
+        "reading": "しょうにん",
+        "meaning": "child (esp. one of elementary school age or younger)"
+      }
+    ]
+  },
+  {
+    "kanji": "男",
+    "lesson": "L9.10",
+    "on_readings": [
+      "ダン",
+      "ナン"
+    ],
+    "kun_readings": [
+      "おとこ",
+      "お"
+    ],
+    "meanings": [
+      "male"
+    ],
+    "examples": [
+      {
+        "word": "二男",
+        "reading": "じなん",
+        "meaning": "second son"
+      },
+      {
+        "word": "次男",
+        "reading": "じなん",
+        "meaning": "second son"
+      },
+      {
+        "word": "男前",
+        "reading": "おとこまえ",
+        "meaning": "handsome man"
+      }
+    ]
+  },
+  {
+    "kanji": "女",
+    "lesson": "L9.10",
+    "on_readings": [
+      "ジョ",
+      "ニョ",
+      "ニョウ"
+    ],
+    "kun_readings": [
+      "おんな",
+      "め"
+    ],
+    "meanings": [
+      "woman",
+      "female"
+    ],
+    "examples": [
+      {
+        "word": "処女",
+        "reading": "しょじょ",
+        "meaning": "virgin (usu. female)"
+      },
+      {
+        "word": "女優",
+        "reading": "じょゆう",
+        "meaning": "actress"
+      },
+      {
+        "word": "女子",
+        "reading": "じょし",
+        "meaning": "woman"
+      }
+    ]
+  },
+  {
+    "kanji": "上",
+    "lesson": "L9.10",
+    "on_readings": [
+      "ジョウ",
+      "ショウ",
+      "シャン"
+    ],
+    "kun_readings": [
+      "うえ",
+      "-うえ",
+      "うわ-",
+      "かみ",
+      "あ.げる",
+      "-あ.げる",
+      "あ.がる",
+      "-あ.がる",
+      "あ.がり",
+      "-あ.がり",
+      "のぼ.る",
+      "のぼ.り",
+      "のぼ.せる",
+      "のぼ.す",
+      "たてまつ.る"
+    ],
+    "meanings": [
+      "above",
+      "up"
+    ],
+    "examples": [
+      {
+        "word": "上り",
+        "reading": "のぼり",
+        "meaning": "ascent"
+      },
+      {
+        "word": "上る",
+        "reading": "あがる",
+        "meaning": "to rise"
+      },
+      {
+        "word": "上る",
+        "reading": "のぼる",
+        "meaning": "to ascend"
+      }
+    ]
+  },
+  {
+    "kanji": "下",
+    "lesson": "L9.10",
+    "on_readings": [
+      "カ",
+      "ゲ"
+    ],
+    "kun_readings": [
+      "した",
+      "しも",
+      "もと",
+      "さ.げる",
+      "さ.がる",
+      "くだ.る",
+      "くだ.り",
+      "くだ.す",
+      "-くだ.す",
+      "くだ.さる",
+      "お.ろす",
+      "お.りる"
+    ],
+    "meanings": [
+      "below",
+      "down",
+      "descend",
+      "give",
+      "low",
+      "inferior"
+    ],
+    "examples": [
+      {
+        "word": "上下",
+        "reading": "うえした",
+        "meaning": "top and bottom"
+      },
+      {
+        "word": "上下",
+        "reading": "じょうげ",
+        "meaning": "top and bottom"
+      },
+      {
+        "word": "下す",
+        "reading": "おろす",
+        "meaning": "to take down"
+      }
+    ]
+  },
+  {
+    "kanji": "左",
+    "lesson": "L9.10",
+    "on_readings": [
+      "サ",
+      "シャ"
+    ],
+    "kun_readings": [
+      "ひだり"
+    ],
+    "meanings": [
+      "left"
+    ],
+    "examples": [
+      {
+        "word": "左側",
+        "reading": "ひだりがわ",
+        "meaning": "left side"
+      },
+      {
+        "word": "左利",
+        "reading": "ひだりきき",
+        "meaning": "left-handedness"
+      },
+      {
+        "word": "左右",
+        "reading": "さゆう",
+        "meaning": "left and right"
+      }
+    ]
+  },
+  {
+    "kanji": "右",
+    "lesson": "L9.10",
+    "on_readings": [
+      "ウ",
+      "ユウ"
+    ],
+    "kun_readings": [
+      "みぎ"
+    ],
+    "meanings": [
+      "right"
+    ],
+    "examples": [
+      {
+        "word": "右側",
+        "reading": "みぎがわ",
+        "meaning": "right side"
+      },
+      {
+        "word": "右手",
+        "reading": "みぎて",
+        "meaning": "right hand"
+      },
+      {
+        "word": "右翼",
+        "reading": "うよく",
+        "meaning": "right wing"
+      }
+    ]
+  },
+  {
+    "kanji": "中",
+    "lesson": "L9.10",
+    "on_readings": [
+      "チュウ"
+    ],
+    "kun_readings": [
+      "なか",
+      "うち",
+      "あた.る"
+    ],
+    "meanings": [
+      "in",
+      "inside",
+      "middle",
+      "mean",
+      "center"
+    ],
+    "examples": [
+      {
+        "word": "お中",
+        "reading": "おなか",
+        "meaning": "belly"
+      },
+      {
+        "word": "さ中",
+        "reading": "さいちゅう",
+        "meaning": "(in) the middle of"
+      },
+      {
+        "word": "中々",
+        "reading": "なかなか",
+        "meaning": "very"
+      }
+    ]
+  },
+  {
+    "kanji": "門",
+    "lesson": "L9.10",
+    "on_readings": [
+      "モン"
+    ],
+    "kun_readings": [
+      "かど",
+      "と"
+    ],
+    "meanings": [
+      "gate",
+      "counter for cannons"
+    ],
+    "examples": [
+      {
+        "word": "入門",
+        "reading": "にゅうもん",
+        "meaning": "becoming a pupil (of)"
+      },
+      {
+        "word": "名門",
+        "reading": "めいもん",
+        "meaning": "distinguished family"
+      },
+      {
+        "word": "学門",
+        "reading": "がくもん",
+        "meaning": "study"
+      }
+    ]
+  },
+  {
+    "kanji": "間",
+    "lesson": "L9.10",
+    "on_readings": [
+      "カン",
+      "ケン"
+    ],
+    "kun_readings": [
+      "あいだ",
+      "ま",
+      "あい"
+    ],
+    "meanings": [
+      "interval",
+      "space"
+    ],
+    "examples": [
+      {
+        "word": "世間",
+        "reading": "せけん",
+        "meaning": "world"
+      },
+      {
+        "word": "中間",
+        "reading": "ちゅうかん",
+        "meaning": "middle"
+      },
+      {
+        "word": "人間",
+        "reading": "にんげん",
+        "meaning": "human being"
+      }
+    ]
+  },
+  {
+    "kanji": "近",
+    "lesson": "L9.10",
+    "on_readings": [
+      "キン",
+      "コン"
+    ],
+    "kun_readings": [
+      "ちか.い"
+    ],
+    "meanings": [
+      "near",
+      "early",
+      "akin",
+      "tantamount"
+    ],
+    "examples": [
+      {
+        "word": "付近",
+        "reading": "ふきん",
+        "meaning": "neighborhood"
+      },
+      {
+        "word": "接近",
+        "reading": "せっきん",
+        "meaning": "getting closer"
+      },
+      {
+        "word": "最近",
+        "reading": "さいきん",
+        "meaning": "recently"
+      }
+    ]
+  },
+  {
+    "kanji": "魚",
+    "lesson": "L9.10",
+    "on_readings": [
+      "ギョ"
+    ],
+    "kun_readings": [
+      "うお",
+      "さかな",
+      "-ざかな"
+    ],
+    "meanings": [
+      "fish"
+    ],
+    "examples": [
+      {
+        "word": "柔魚",
+        "reading": "イカ",
+        "meaning": "cuttlefish"
+      },
+      {
+        "word": "章魚",
+        "reading": "タコ",
+        "meaning": "octopus"
+      },
+      {
+        "word": "金魚",
+        "reading": "きんぎょ",
+        "meaning": "goldfish (Carassius auratus)"
+      }
+    ]
+  },
+  {
+    "kanji": "手",
+    "lesson": "L9.10",
+    "on_readings": [
+      "シュ",
+      "ズ"
+    ],
+    "kun_readings": [
+      "て",
+      "て-",
+      "-て",
+      "た-"
+    ],
+    "meanings": [
+      "hand"
+    ],
+    "examples": [
+      {
+        "word": "上手",
+        "reading": "じょうず",
+        "meaning": "skillful"
+      },
+      {
+        "word": "下手",
+        "reading": "したて",
+        "meaning": "humble position"
+      },
+      {
+        "word": "下手",
+        "reading": "へた",
+        "meaning": "unskillful"
+      }
+    ]
+  },
+  {
+    "kanji": "犬",
+    "lesson": "L9.10",
+    "on_readings": [
+      "ケン"
+    ],
+    "kun_readings": [
+      "いぬ",
+      "いぬ-"
+    ],
+    "meanings": [
+      "dog"
+    ],
+    "examples": [
+      {
+        "word": "愛犬",
+        "reading": "あいけん",
+        "meaning": "pet dog"
+      },
+      {
+        "word": "盲導犬",
+        "reading": "もうどうけん",
+        "meaning": "guide dog"
+      },
+      {
+        "word": "忠犬",
+        "reading": "ちゅうけん",
+        "meaning": "faithful dog"
+      }
+    ]
+  },
+  {
+    "kanji": "早",
+    "lesson": "L9.10",
+    "on_readings": [
+      "ソウ",
+      "サッ"
+    ],
+    "kun_readings": [
+      "はや.い",
+      "はや",
+      "はや-",
+      "はや.まる",
+      "はや.める",
+      "さ-"
+    ],
+    "meanings": [
+      "early",
+      "fast"
+    ],
+    "examples": [
+      {
+        "word": "早々",
+        "reading": "はやばや",
+        "meaning": "early"
+      },
+      {
+        "word": "早い",
+        "reading": "はやい",
+        "meaning": "fast"
+      },
+      {
+        "word": "早く",
+        "reading": "はやく",
+        "meaning": "early"
+      }
+    ]
+  },
+  {
+    "kanji": "計",
+    "lesson": "L9.10",
+    "on_readings": [
+      "ケイ"
+    ],
+    "kun_readings": [
+      "はか.る",
+      "はか.らう"
+    ],
+    "meanings": [
+      "plot",
+      "plan",
+      "scheme",
+      "measure"
+    ],
+    "examples": [
+      {
+        "word": "会計",
+        "reading": "かいけい",
+        "meaning": "accounting"
+      },
+      {
+        "word": "余計",
+        "reading": "よけい",
+        "meaning": "extra"
+      },
+      {
+        "word": "合計",
+        "reading": "ごうけい",
+        "meaning": "sum total"
+      }
+    ]
+  },
+  {
+    "kanji": "外",
+    "lesson": "L9.10",
+    "on_readings": [
+      "ガイ",
+      "ゲ"
+    ],
+    "kun_readings": [
+      "そと",
+      "ほか",
+      "はず.す",
+      "はず.れる",
+      "と-"
+    ],
+    "meanings": [
+      "outside"
+    ],
+    "examples": [
+      {
+        "word": "以外",
+        "reading": "いがい",
+        "meaning": "excluding"
+      },
+      {
+        "word": "例外",
+        "reading": "れいがい",
+        "meaning": "exception"
+      },
+      {
+        "word": "国外",
+        "reading": "こくがい",
+        "meaning": "outside the country"
+      }
+    ]
+  },
+  {
+    "kanji": "兄",
+    "lesson": "L11.12",
+    "on_readings": [
+      "ケイ",
+      "キョウ"
+    ],
+    "kun_readings": [
+      "あに"
+    ],
+    "meanings": [
+      "elder brother",
+      "big brother"
+    ],
+    "examples": [
+      {
+        "word": "兄弟",
+        "reading": "きょうだい",
+        "meaning": "brothers and sisters"
+      },
+      {
+        "word": "父兄",
+        "reading": "ふけい",
+        "meaning": "guardians"
+      },
+      {
+        "word": "兄さん",
+        "reading": "にいさん",
+        "meaning": "older brother"
+      }
+    ]
+  },
+  {
+    "kanji": "弟",
+    "lesson": "L11.12",
+    "on_readings": [
+      "テイ",
+      "ダイ",
+      "デ"
+    ],
+    "kun_readings": [
+      "おとうと"
+    ],
+    "meanings": [
+      "younger brother",
+      "faithful service to elders"
+    ],
+    "examples": [
+      {
+        "word": "兄弟",
+        "reading": "きょうだい",
+        "meaning": "brothers and sisters"
+      },
+      {
+        "word": "弟子",
+        "reading": "でし",
+        "meaning": "pupil"
+      },
+      {
+        "word": "従兄弟",
+        "reading": "いとこ",
+        "meaning": "cousin (male)"
+      }
+    ]
+  },
+  {
+    "kanji": "姉",
+    "lesson": "L11.12",
+    "on_readings": [
+      "シ"
+    ],
+    "kun_readings": [
+      "あね",
+      "はは"
+    ],
+    "meanings": [
+      "elder sister"
+    ],
+    "examples": [
+      {
+        "word": "姉妹",
+        "reading": "しまい",
+        "meaning": "sisters"
+      },
+      {
+        "word": "姉さん",
+        "reading": "ねえさん",
+        "meaning": "older sister"
+      },
+      {
+        "word": "お姉さん",
+        "reading": "おねえさん",
+        "meaning": "older sister"
+      }
+    ]
+  },
+  {
+    "kanji": "妹",
+    "lesson": "L11.12",
+    "on_readings": [
+      "マイ"
+    ],
+    "kun_readings": [
+      "いもうと"
+    ],
+    "meanings": [
+      "younger sister"
+    ],
+    "examples": [
+      {
+        "word": "姉妹",
+        "reading": "しまい",
+        "meaning": "sisters"
+      },
+      {
+        "word": "実妹",
+        "reading": "じつまい",
+        "meaning": "biological younger sister"
+      },
+      {
+        "word": "弟妹",
+        "reading": "ていまい",
+        "meaning": "younger brother and sister"
+      }
+    ]
+  },
+  {
+    "kanji": "家",
+    "lesson": "L11.12",
+    "on_readings": [
+      "カ",
+      "ケ"
+    ],
+    "kun_readings": [
+      "いえ",
+      "や",
+      "うち"
+    ],
+    "meanings": [
+      "house",
+      "home",
+      "family",
+      "professional",
+      "expert",
+      "performer"
+    ],
+    "examples": [
+      {
+        "word": "一家",
+        "reading": "いっか",
+        "meaning": "a family"
+      },
+      {
+        "word": "作家",
+        "reading": "さっか",
+        "meaning": "author"
+      },
+      {
+        "word": "国家",
+        "reading": "こっか",
+        "meaning": "state"
+      }
+    ]
+  },
+  {
+    "kanji": "族",
+    "lesson": "L11.12",
+    "on_readings": [
+      "ゾク"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "tribe",
+      "family"
+    ],
+    "examples": [
+      {
+        "word": "家族",
+        "reading": "かぞく",
+        "meaning": "family"
+      },
+      {
+        "word": "民族",
+        "reading": "みんぞく",
+        "meaning": "people"
+      },
+      {
+        "word": "親族",
+        "reading": "しんぞく",
+        "meaning": "relative"
+      }
+    ]
+  },
+  {
+    "kanji": "春",
+    "lesson": "L11.12",
+    "on_readings": [
+      "シュン"
+    ],
+    "kun_readings": [
+      "はる"
+    ],
+    "meanings": [
+      "springtime",
+      "spring (season)"
+    ],
+    "examples": [
+      {
+        "word": "売春",
+        "reading": "ばいしゅん",
+        "meaning": "prostitution"
+      },
+      {
+        "word": "早春",
+        "reading": "そうしゅん",
+        "meaning": "early spring"
+      },
+      {
+        "word": "春分",
+        "reading": "しゅんぶん",
+        "meaning": "vernal equinox"
+      }
+    ]
+  },
+  {
+    "kanji": "夏",
+    "lesson": "L11.12",
+    "on_readings": [
+      "カ",
+      "ガ",
+      "ゲ"
+    ],
+    "kun_readings": [
+      "なつ"
+    ],
+    "meanings": [
+      "summer"
+    ],
+    "examples": [
+      {
+        "word": "初夏",
+        "reading": "しょか",
+        "meaning": "early summer"
+      },
+      {
+        "word": "夏季",
+        "reading": "かき",
+        "meaning": "summer season"
+      },
+      {
+        "word": "夏期",
+        "reading": "かき",
+        "meaning": "summer term (e.g. school)"
+      }
+    ]
+  },
+  {
+    "kanji": "秋",
+    "lesson": "L11.12",
+    "on_readings": [
+      "シュウ"
+    ],
+    "kun_readings": [
+      "あき",
+      "とき"
+    ],
+    "meanings": [
+      "autumn"
+    ],
+    "examples": [
+      {
+        "word": "秋分",
+        "reading": "しゅうぶん",
+        "meaning": "autumnal equinox"
+      },
+      {
+        "word": "秋風",
+        "reading": "あきかぜ",
+        "meaning": "autumn breeze"
+      },
+      {
+        "word": "春夏秋冬",
+        "reading": "しゅんかしゅうとう",
+        "meaning": "spring, summer, autumn (fall) and winter"
+      }
+    ]
+  },
+  {
+    "kanji": "冬",
+    "lesson": "L11.12",
+    "on_readings": [
+      "トウ"
+    ],
+    "kun_readings": [
+      "ふゆ"
+    ],
+    "meanings": [
+      "winter"
+    ],
+    "examples": [
+      {
+        "word": "冬季",
+        "reading": "とうき",
+        "meaning": "winter season"
+      },
+      {
+        "word": "冬期",
+        "reading": "とうき",
+        "meaning": "winter"
+      },
+      {
+        "word": "冬眠",
+        "reading": "とうみん",
+        "meaning": "hibernation"
+      }
+    ]
+  },
+  {
+    "kanji": "気",
+    "lesson": "L11.12",
+    "on_readings": [
+      "キ",
+      "ケ"
+    ],
+    "kun_readings": [
+      "いき",
+      "き"
+    ],
+    "meanings": [
+      "spirit",
+      "mind",
+      "air",
+      "atmosphere",
+      "mood"
+    ],
+    "examples": [
+      {
+        "word": "上気",
+        "reading": "うわき",
+        "meaning": "extramarital sex"
+      },
+      {
+        "word": "乗気",
+        "reading": "のりき",
+        "meaning": "interest"
+      },
+      {
+        "word": "人気",
+        "reading": "にんき",
+        "meaning": "popularity"
+      }
+    ]
+  },
+  {
+    "kanji": "天",
+    "lesson": "L11.12",
+    "on_readings": [
+      "テン"
+    ],
+    "kun_readings": [
+      "あまつ",
+      "あめ",
+      "あま-"
+    ],
+    "meanings": [
+      "heavens",
+      "sky",
+      "imperial"
+    ],
+    "examples": [
+      {
+        "word": "天下",
+        "reading": "てんか",
+        "meaning": "the whole world"
+      },
+      {
+        "word": "天井",
+        "reading": "てんじょう",
+        "meaning": "ceiling"
+      },
+      {
+        "word": "天体",
+        "reading": "てんたい",
+        "meaning": "heavenly body"
+      }
+    ]
+  },
+  {
+    "kanji": "多",
+    "lesson": "L11.12",
+    "on_readings": [
+      "タ"
+    ],
+    "kun_readings": [
+      "おお.い",
+      "まさ.に",
+      "まさ.る"
+    ],
+    "meanings": [
+      "many",
+      "frequent",
+      "much"
+    ],
+    "examples": [
+      {
+        "word": "多い",
+        "reading": "おおい",
+        "meaning": "many"
+      },
+      {
+        "word": "多分",
+        "reading": "たぶん",
+        "meaning": "probably"
+      },
+      {
+        "word": "多大",
+        "reading": "ただい",
+        "meaning": "great (quantity, amount, etc.)"
+      }
+    ]
+  },
+  {
+    "kanji": "少",
+    "lesson": "L11.12",
+    "on_readings": [
+      "ショウ"
+    ],
+    "kun_readings": [
+      "すく.ない",
+      "すこ.し"
+    ],
+    "meanings": [
+      "few",
+      "little"
+    ],
+    "examples": [
+      {
+        "word": "多少",
+        "reading": "たしょう",
+        "meaning": "a little"
+      },
+      {
+        "word": "少々",
+        "reading": "しょうしょう",
+        "meaning": "a little"
+      },
+      {
+        "word": "少い",
+        "reading": "すくない",
+        "meaning": "few"
+      }
+    ]
+  },
+  {
+    "kanji": "元",
+    "lesson": "L11.12",
+    "on_readings": [
+      "ゲン",
+      "ガン"
+    ],
+    "kun_readings": [
+      "もと"
+    ],
+    "meanings": [
+      "beginning",
+      "former time",
+      "origin"
+    ],
+    "examples": [
+      {
+        "word": "元々",
+        "reading": "もともと",
+        "meaning": "originally"
+      },
+      {
+        "word": "元元",
+        "reading": "もともと",
+        "meaning": "originally"
+      },
+      {
+        "word": "元号",
+        "reading": "げんごう",
+        "meaning": "name of an imperial era (e.g. Heisei, Shōwa)"
+      }
+    ]
+  },
+  {
+    "kanji": "歩",
+    "lesson": "L11.12",
+    "on_readings": [
+      "ホ",
+      "ブ",
+      "フ"
+    ],
+    "kun_readings": [
+      "ある.く",
+      "あゆ.む"
+    ],
+    "meanings": [
+      "walk",
+      "counter for steps"
+    ],
+    "examples": [
+      {
+        "word": "初歩",
+        "reading": "しょほ",
+        "meaning": "basics"
+      },
+      {
+        "word": "徒歩",
+        "reading": "とほ",
+        "meaning": "walking"
+      },
+      {
+        "word": "散歩",
+        "reading": "さんぽ",
+        "meaning": "walk"
+      }
+    ]
+  },
+  {
+    "kanji": "入",
+    "lesson": "L13.14",
+    "on_readings": [
+      "ニュウ",
+      "ジュ"
+    ],
+    "kun_readings": [
+      "い.る",
+      "-い.る",
+      "-い.り",
+      "い.れる",
+      "-い.れ",
+      "はい.る"
+    ],
+    "meanings": [
+      "enter",
+      "insert"
+    ],
+    "examples": [
+      {
+        "word": "仕入",
+        "reading": "しいれ",
+        "meaning": "buying (of stock, materials, etc.)"
+      },
+      {
+        "word": "侵入",
+        "reading": "しんにゅう",
+        "meaning": "invasion"
+      },
+      {
+        "word": "入る",
+        "reading": "いる",
+        "meaning": "to enter"
+      }
+    ]
+  },
+  {
+    "kanji": "出",
+    "lesson": "L13.14",
+    "on_readings": [
+      "シュツ",
+      "スイ"
+    ],
+    "kun_readings": [
+      "で.る",
+      "-で",
+      "だ.す",
+      "-だ.す",
+      "い.でる",
+      "い.だす"
+    ],
+    "meanings": [
+      "exit",
+      "leave",
+      "go out",
+      "come out",
+      "put out",
+      "protrude"
+    ],
+    "examples": [
+      {
+        "word": "人出",
+        "reading": "ひとで",
+        "meaning": "crowd"
+      },
+      {
+        "word": "出す",
+        "reading": "だす",
+        "meaning": "to take out"
+      },
+      {
+        "word": "出る",
+        "reading": "でる",
+        "meaning": "to leave"
+      }
+    ]
+  },
+  {
+    "kanji": "広",
+    "lesson": "L13.14",
+    "on_readings": [
+      "コウ"
+    ],
+    "kun_readings": [
+      "ひろ.い",
+      "ひろ.まる",
+      "ひろ.める",
+      "ひろ.がる",
+      "ひろ.げる"
+    ],
+    "meanings": [
+      "wide",
+      "broad",
+      "spacious"
+    ],
+    "examples": [
+      {
+        "word": "広い",
+        "reading": "ひろい",
+        "meaning": "spacious"
+      },
+      {
+        "word": "広さ",
+        "reading": "ひろさ",
+        "meaning": "area"
+      },
+      {
+        "word": "広告",
+        "reading": "こうこく",
+        "meaning": "advertisement"
+      }
+    ]
+  },
+  {
+    "kanji": "止",
+    "lesson": "L13.14",
+    "on_readings": [
+      "シ"
+    ],
+    "kun_readings": [
+      "と.まる",
+      "-ど.まり",
+      "と.める",
+      "-と.める",
+      "-ど.め",
+      "とど.める",
+      "とど.め",
+      "とど.まる",
+      "や.める",
+      "や.む",
+      "-や.む",
+      "よ.す",
+      "-さ.す",
+      "-さ.し"
+    ],
+    "meanings": [
+      "stop",
+      "halt"
+    ],
+    "examples": [
+      {
+        "word": "中止",
+        "reading": "ちゅうし",
+        "meaning": "interruption"
+      },
+      {
+        "word": "停止",
+        "reading": "ていし",
+        "meaning": "stoppage"
+      },
+      {
+        "word": "制止",
+        "reading": "せいし",
+        "meaning": "control"
+      }
+    ]
+  },
+  {
+    "kanji": "雨",
+    "lesson": "L13.14",
+    "on_readings": [
+      "ウ"
+    ],
+    "kun_readings": [
+      "あめ",
+      "あま-",
+      "-さめ"
+    ],
+    "meanings": [
+      "rain"
+    ],
+    "examples": [
+      {
+        "word": "大雨",
+        "reading": "おおあめ",
+        "meaning": "heavy rain"
+      },
+      {
+        "word": "小雨",
+        "reading": "こさめ",
+        "meaning": "light rain"
+      },
+      {
+        "word": "時雨",
+        "reading": "しぐれ",
+        "meaning": "rain shower in late autumn (fall) or early winter"
+      }
+    ]
+  },
+  {
+    "kanji": "開",
+    "lesson": "L13.14",
+    "on_readings": [
+      "カイ"
+    ],
+    "kun_readings": [
+      "ひら.く",
+      "ひら.き",
+      "-びら.き",
+      "ひら.ける",
+      "あ.く",
+      "あ.ける"
+    ],
+    "meanings": [
+      "open",
+      "unfold",
+      "unseal"
+    ],
+    "examples": [
+      {
+        "word": "公開",
+        "reading": "こうかい",
+        "meaning": "opening to the public"
+      },
+      {
+        "word": "再開",
+        "reading": "さいかい",
+        "meaning": "reopening"
+      },
+      {
+        "word": "展開",
+        "reading": "てんかい",
+        "meaning": "development"
+      }
+    ]
+  },
+  {
+    "kanji": "海",
+    "lesson": "L13.14",
+    "on_readings": [
+      "カイ"
+    ],
+    "kun_readings": [
+      "うみ"
+    ],
+    "meanings": [
+      "sea",
+      "ocean"
+    ],
+    "examples": [
+      {
+        "word": "海べ",
+        "reading": "うみべ",
+        "meaning": "beach"
+      },
+      {
+        "word": "海上",
+        "reading": "かいじょう",
+        "meaning": "(on the) sea"
+      },
+      {
+        "word": "海嘯",
+        "reading": "つなみ",
+        "meaning": "tsunami"
+      }
+    ]
+  },
+  {
+    "kanji": "川",
+    "lesson": "L13.14",
+    "on_readings": [
+      "セン"
+    ],
+    "kun_readings": [
+      "かわ"
+    ],
+    "meanings": [
+      "stream",
+      "river",
+      "river or three-stroke river radical (no. 47)"
+    ],
+    "examples": [
+      {
+        "word": "小川",
+        "reading": "おがわ",
+        "meaning": "stream"
+      },
+      {
+        "word": "川原",
+        "reading": "かわら",
+        "meaning": "dry riverbed"
+      },
+      {
+        "word": "川口",
+        "reading": "かこう",
+        "meaning": "mouth of river"
+      }
+    ]
+  },
+  {
+    "kanji": "世",
+    "lesson": "L13.14",
+    "on_readings": [
+      "セイ",
+      "セ",
+      "ソウ"
+    ],
+    "kun_readings": [
+      "よ"
+    ],
+    "meanings": [
+      "generation",
+      "world",
+      "society",
+      "public"
+    ],
+    "examples": [
+      {
+        "word": "世代",
+        "reading": "せだい",
+        "meaning": "generation"
+      },
+      {
+        "word": "世帯",
+        "reading": "せたい",
+        "meaning": "household"
+      },
+      {
+        "word": "世界",
+        "reading": "せかい",
+        "meaning": "the world"
+      }
+    ]
+  },
+  {
+    "kanji": "界",
+    "lesson": "L13.14",
+    "on_readings": [
+      "カイ"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "world",
+      "boundary"
+    ],
+    "examples": [
+      {
+        "word": "世界",
+        "reading": "せかい",
+        "meaning": "the world"
+      },
+      {
+        "word": "国界",
+        "reading": "こっきょう",
+        "meaning": "border (between countries)"
+      },
+      {
+        "word": "境界",
+        "reading": "きょうかい",
+        "meaning": "boundary"
+      }
+    ]
+  },
+  {
+    "kanji": "映",
+    "lesson": "L13.14",
+    "on_readings": [
+      "エイ"
+    ],
+    "kun_readings": [
+      "うつ.る",
+      "うつ.す",
+      "は.える",
+      "-ば.え"
+    ],
+    "meanings": [
+      "reflect",
+      "reflection",
+      "projection"
+    ],
+    "examples": [
+      {
+        "word": "上映",
+        "reading": "じょうえい",
+        "meaning": "screening (a movie)"
+      },
+      {
+        "word": "反映",
+        "reading": "はんえい",
+        "meaning": "reflection (of light)"
+      },
+      {
+        "word": "映す",
+        "reading": "うつす",
+        "meaning": "to project"
+      }
+    ]
+  },
+  {
+    "kanji": "画",
+    "lesson": "L13.14",
+    "on_readings": [
+      "ガ",
+      "カク",
+      "エ",
+      "カイ"
+    ],
+    "kun_readings": [
+      "えが.く",
+      "かく.する",
+      "かぎ.る",
+      "はかりごと",
+      "はか.る"
+    ],
+    "meanings": [
+      "brush-stroke",
+      "picture"
+    ],
+    "examples": [
+      {
+        "word": "企画",
+        "reading": "きかく",
+        "meaning": "planning"
+      },
+      {
+        "word": "区画",
+        "reading": "くかく",
+        "meaning": "division"
+      },
+      {
+        "word": "字画",
+        "reading": "じかく",
+        "meaning": "strokes in a Chinese character"
+      }
+    ]
+  },
+  {
+    "kanji": "花",
+    "lesson": "L13.14",
+    "on_readings": [
+      "カ",
+      "ケ"
+    ],
+    "kun_readings": [
+      "はな"
+    ],
+    "meanings": [
+      "flower"
+    ],
+    "examples": [
+      {
+        "word": "活花",
+        "reading": "いけばな",
+        "meaning": "ikebana"
+      },
+      {
+        "word": "火花",
+        "reading": "ひばな",
+        "meaning": "spark"
+      },
+      {
+        "word": "生花",
+        "reading": "いけばな",
+        "meaning": "ikebana"
+      }
+    ]
+  },
+  {
+    "kanji": "茶",
+    "lesson": "L13.14",
+    "on_readings": [
+      "チャ",
+      "サ"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "tea"
+    ],
+    "examples": [
+      {
+        "word": "お茶",
+        "reading": "おちゃ",
+        "meaning": "tea (esp. green or barley)"
+      },
+      {
+        "word": "御茶",
+        "reading": "おちゃ",
+        "meaning": "tea (esp. green or barley)"
+      },
+      {
+        "word": "無茶",
+        "reading": "むちゃ",
+        "meaning": "absurd"
+      }
+    ]
+  },
+  {
+    "kanji": "英",
+    "lesson": "L13.14",
+    "on_readings": [
+      "エイ"
+    ],
+    "kun_readings": [
+      "はなぶさ"
+    ],
+    "meanings": [
+      "England",
+      "English",
+      "hero",
+      "outstanding",
+      "calyx"
+    ],
+    "examples": [
+      {
+        "word": "和英",
+        "reading": "わえい",
+        "meaning": "Japanese-English"
+      },
+      {
+        "word": "英和",
+        "reading": "えいわ",
+        "meaning": "English-Japanese"
+      },
+      {
+        "word": "英文",
+        "reading": "えいぶん",
+        "meaning": "English writing"
+      }
+    ]
+  },
+  {
+    "kanji": "語",
+    "lesson": "L13.14",
+    "on_readings": [
+      "ゴ"
+    ],
+    "kun_readings": [
+      "かた.る",
+      "かた.らう"
+    ],
+    "meanings": [
+      "word",
+      "speech",
+      "language"
+    ],
+    "examples": [
+      {
+        "word": "俗語",
+        "reading": "ぞくご",
+        "meaning": "colloquialism"
+      },
+      {
+        "word": "倭語",
+        "reading": "わご",
+        "meaning": "Japanese language"
+      },
+      {
+        "word": "単語",
+        "reading": "たんご",
+        "meaning": "word"
+      }
+    ]
+  },
+  {
+    "kanji": "体",
+    "lesson": "L15.16",
+    "on_readings": [
+      "タイ",
+      "テイ"
+    ],
+    "kun_readings": [
+      "からだ",
+      "かたち"
+    ],
+    "meanings": [
+      "body",
+      "substance",
+      "object",
+      "reality",
+      "counter for images"
+    ],
+    "examples": [
+      {
+        "word": "一体",
+        "reading": "いったい",
+        "meaning": "(what) the heck"
+      },
+      {
+        "word": "主体",
+        "reading": "しゅたい",
+        "meaning": "main constituent"
+      },
+      {
+        "word": "事体",
+        "reading": "じたい",
+        "meaning": "situation"
+      }
+    ]
+  },
+  {
+    "kanji": "足",
+    "lesson": "L15.16",
+    "on_readings": [
+      "ソク"
+    ],
+    "kun_readings": [
+      "あし",
+      "た.りる",
+      "た.る",
+      "た.す"
+    ],
+    "meanings": [
+      "leg",
+      "foot",
+      "be sufficient",
+      "counter for pairs of footwear"
+    ],
+    "examples": [
+      {
+        "word": "一足",
+        "reading": "ひとあし",
+        "meaning": "a step"
+      },
+      {
+        "word": "不足",
+        "reading": "ふそく",
+        "meaning": "insufficiency"
+      },
+      {
+        "word": "休足",
+        "reading": "きゅうそく",
+        "meaning": "rest"
+      }
+    ]
+  },
+  {
+    "kanji": "口",
+    "lesson": "L15.16",
+    "on_readings": [
+      "コウ",
+      "ク"
+    ],
+    "kun_readings": [
+      "くち"
+    ],
+    "meanings": [
+      "mouth"
+    ],
+    "examples": [
+      {
+        "word": "一口",
+        "reading": "ひとくち",
+        "meaning": "mouthful"
+      },
+      {
+        "word": "人口",
+        "reading": "じんこう",
+        "meaning": "population"
+      },
+      {
+        "word": "入口",
+        "reading": "いりぐち",
+        "meaning": "entrance"
+      }
+    ]
+  },
+  {
+    "kanji": "顔",
+    "lesson": "L15.16",
+    "on_readings": [
+      "ガン"
+    ],
+    "kun_readings": [
+      "かお"
+    ],
+    "meanings": [
+      "face",
+      "expression"
+    ],
+    "examples": [
+      {
+        "word": "寝顔",
+        "reading": "ねがお",
+        "meaning": "sleeping face"
+      },
+      {
+        "word": "朝顔",
+        "reading": "あさがお",
+        "meaning": "Japanese morning glory (Ipomoea nil)"
+      },
+      {
+        "word": "横顔",
+        "reading": "よこがお",
+        "meaning": "profile"
+      }
+    ]
+  },
+  {
+    "kanji": "耳",
+    "lesson": "L15.16",
+    "on_readings": [
+      "ジ"
+    ],
+    "kun_readings": [
+      "みみ"
+    ],
+    "meanings": [
+      "ear"
+    ],
+    "examples": [
+      {
+        "word": "耳元",
+        "reading": "みみもと",
+        "meaning": "close to the ear"
+      },
+      {
+        "word": "耳許",
+        "reading": "みみもと",
+        "meaning": "close to the ear"
+      },
+      {
+        "word": "耳もと",
+        "reading": "みみもと",
+        "meaning": "close to the ear"
+      }
+    ]
+  },
+  {
+    "kanji": "目",
+    "lesson": "L15.16",
+    "on_readings": [
+      "モク",
+      "ボク"
+    ],
+    "kun_readings": [
+      "め",
+      "-め",
+      "ま-"
+    ],
+    "meanings": [
+      "eye",
+      "class",
+      "look",
+      "insight",
+      "experience",
+      "care",
+      "favor"
+    ],
+    "examples": [
+      {
+        "word": "一目",
+        "reading": "ひとめ",
+        "meaning": "glance"
+      },
+      {
+        "word": "丁目",
+        "reading": "ちょうめ",
+        "meaning": "nth district of a town"
+      },
+      {
+        "word": "人目",
+        "reading": "ひとめ",
+        "meaning": "(public) notice"
+      }
+    ]
+  },
+  {
+    "kanji": "立",
+    "lesson": "L15.16",
+    "on_readings": [
+      "リツ",
+      "リュウ",
+      "リットル"
+    ],
+    "kun_readings": [
+      "た.つ",
+      "-た.つ",
+      "た.ち-",
+      "た.てる",
+      "-た.てる",
+      "た.て-",
+      "たて-",
+      "-た.て",
+      "-だ.て",
+      "-だ.てる"
+    ],
+    "meanings": [
+      "stand up",
+      "rise",
+      "set up",
+      "erect"
+    ],
+    "examples": [
+      {
+        "word": "両立",
+        "reading": "りょうりつ",
+        "meaning": "compatibility"
+      },
+      {
+        "word": "中立",
+        "reading": "ちゅうりつ",
+        "meaning": "neutrality"
+      },
+      {
+        "word": "公立",
+        "reading": "こうりつ",
+        "meaning": "public (institution)"
+      }
+    ]
+  },
+  {
+    "kanji": "知",
+    "lesson": "L15.16",
+    "on_readings": [
+      "チ"
+    ],
+    "kun_readings": [
+      "し.る",
+      "し.らせる"
+    ],
+    "meanings": [
+      "know",
+      "wisdom"
+    ],
+    "examples": [
+      {
+        "word": "予知",
+        "reading": "よち",
+        "meaning": "foresight"
+      },
+      {
+        "word": "承知",
+        "reading": "しょうち",
+        "meaning": "knowledge"
+      },
+      {
+        "word": "未知",
+        "reading": "みち",
+        "meaning": "not yet known"
+      }
+    ]
+  },
+  {
+    "kanji": "住",
+    "lesson": "L15.16",
+    "on_readings": [
+      "ジュウ",
+      "ヂュウ",
+      "チュウ"
+    ],
+    "kun_readings": [
+      "す.む",
+      "す.まう",
+      "-ず.まい"
+    ],
+    "meanings": [
+      "dwell",
+      "reside",
+      "live",
+      "inhabit"
+    ],
+    "examples": [
+      {
+        "word": "住い",
+        "reading": "すまい",
+        "meaning": "dwelling"
+      },
+      {
+        "word": "住む",
+        "reading": "すむ",
+        "meaning": "to live (of humans)"
+      },
+      {
+        "word": "住処",
+        "reading": "じゅうしょ",
+        "meaning": "address (of a home, business, etc.)"
+      }
+    ]
+  },
+  {
+    "kanji": "思",
+    "lesson": "L15.16",
+    "on_readings": [
+      "シ"
+    ],
+    "kun_readings": [
+      "おも.う",
+      "おもえら.く",
+      "おぼ.す"
+    ],
+    "meanings": [
+      "think"
+    ],
+    "examples": [
+      {
+        "word": "思い",
+        "reading": "おもい",
+        "meaning": "thought"
+      },
+      {
+        "word": "思う",
+        "reading": "おもう",
+        "meaning": "to think"
+      },
+      {
+        "word": "思出",
+        "reading": "おもいで",
+        "meaning": "memories"
+      }
+    ]
+  },
+  {
+    "kanji": "使",
+    "lesson": "L15.16",
+    "on_readings": [
+      "シ"
+    ],
+    "kun_readings": [
+      "つか.う",
+      "つか.い",
+      "-つか.い",
+      "-づか.い"
+    ],
+    "meanings": [
+      "use",
+      "send on a mission",
+      "order",
+      "messenger",
+      "envoy",
+      "ambassador",
+      "cause"
+    ],
+    "examples": [
+      {
+        "word": "使い",
+        "reading": "つかい",
+        "meaning": "errand"
+      },
+      {
+        "word": "使う",
+        "reading": "つかう",
+        "meaning": "to use (a tool, method, etc.)"
+      },
+      {
+        "word": "使命",
+        "reading": "しめい",
+        "meaning": "mission"
+      }
+    ]
+  },
+  {
+    "kanji": "作",
+    "lesson": "L15.16",
+    "on_readings": [
+      "サク",
+      "サ"
+    ],
+    "kun_readings": [
+      "つく.る",
+      "つく.り",
+      "-づく.り"
+    ],
+    "meanings": [
+      "make",
+      "production",
+      "prepare",
+      "build"
+    ],
+    "examples": [
+      {
+        "word": "不作",
+        "reading": "ふさく",
+        "meaning": "poor crop"
+      },
+      {
+        "word": "作る",
+        "reading": "つくる",
+        "meaning": "to make"
+      },
+      {
+        "word": "作動",
+        "reading": "さどう",
+        "meaning": "operation"
+      }
+    ]
+  },
+  {
+    "kanji": "品",
+    "lesson": "L15.16",
+    "on_readings": [
+      "ヒン",
+      "ホン"
+    ],
+    "kun_readings": [
+      "しな"
+    ],
+    "meanings": [
+      "goods",
+      "refinement",
+      "dignity",
+      "article",
+      "counter for meal courses"
+    ],
+    "examples": [
+      {
+        "word": "上品",
+        "reading": "じょうひん",
+        "meaning": "elegant"
+      },
+      {
+        "word": "下品",
+        "reading": "げひん",
+        "meaning": "vulgar"
+      },
+      {
+        "word": "作品",
+        "reading": "さくひん",
+        "meaning": "work (e.g. book, film, painting, composition)"
+      }
+    ]
+  },
+  {
+    "kanji": "長",
+    "lesson": "L15.16",
+    "on_readings": [
+      "チョウ"
+    ],
+    "kun_readings": [
+      "なが.い",
+      "おさ"
+    ],
+    "meanings": [
+      "long",
+      "leader",
+      "superior",
+      "senior"
+    ],
+    "examples": [
+      {
+        "word": "会長",
+        "reading": "かいちょう",
+        "meaning": "president (of a society)"
+      },
+      {
+        "word": "体長",
+        "reading": "たいちょう",
+        "meaning": "length (of an animal)"
+      },
+      {
+        "word": "学長",
+        "reading": "がくちょう",
+        "meaning": "(university) president"
+      }
+    ]
+  },
+  {
+    "kanji": "明",
+    "lesson": "L15.16",
+    "on_readings": [
+      "メイ",
+      "ミョウ",
+      "ミン"
+    ],
+    "kun_readings": [
+      "あ.かり",
+      "あか.るい",
+      "あか.るむ",
+      "あか.らむ",
+      "あき.らか",
+      "あ.ける",
+      "-あ.け",
+      "あ.く",
+      "あ.くる",
+      "あ.かす"
+    ],
+    "meanings": [
+      "bright",
+      "light"
+    ],
+    "examples": [
+      {
+        "word": "不明",
+        "reading": "ふめい",
+        "meaning": "unclear"
+      },
+      {
+        "word": "克明",
+        "reading": "こくめい",
+        "meaning": "detailed"
+      },
+      {
+        "word": "公明",
+        "reading": "こうめい",
+        "meaning": "fairness"
+      }
+    ]
+  },
+  {
+    "kanji": "肉",
+    "lesson": "L15.16",
+    "on_readings": [
+      "ニク"
+    ],
+    "kun_readings": [
+      "しし"
+    ],
+    "meanings": [
+      "meat"
+    ],
+    "examples": [
+      {
+        "word": "挽肉",
+        "reading": "ひきにく",
+        "meaning": "minced meat"
+      },
+      {
+        "word": "焼肉",
+        "reading": "やきにく",
+        "meaning": "yakiniku"
+      },
+      {
+        "word": "牛肉",
+        "reading": "ぎゅうにく",
+        "meaning": "beef"
+      }
+    ]
+  },
+  {
+    "kanji": "問",
+    "lesson": "L17.18",
+    "on_readings": [
+      "モン"
+    ],
+    "kun_readings": [
+      "と.う",
+      "と.い",
+      "とん"
+    ],
+    "meanings": [
+      "question",
+      "ask",
+      "problem"
+    ],
+    "examples": [
+      {
+        "word": "問い",
+        "reading": "とい",
+        "meaning": "question"
+      },
+      {
+        "word": "問う",
+        "reading": "とう",
+        "meaning": "to ask"
+      },
+      {
+        "word": "問屋",
+        "reading": "とんや",
+        "meaning": "wholesale store"
+      }
+    ]
+  },
+  {
+    "kanji": "答",
+    "lesson": "L17.18",
+    "on_readings": [
+      "トウ"
+    ],
+    "kun_readings": [
+      "こた.える",
+      "こた.え"
+    ],
+    "meanings": [
+      "solution",
+      "answer"
+    ],
+    "examples": [
+      {
+        "word": "問答",
+        "reading": "もんどう",
+        "meaning": "questions and answers"
+      },
+      {
+        "word": "回答",
+        "reading": "かいとう",
+        "meaning": "reply"
+      },
+      {
+        "word": "応答",
+        "reading": "おうとう",
+        "meaning": "reply"
+      }
+    ]
+  },
+  {
+    "kanji": "心",
+    "lesson": "L17.18",
+    "on_readings": [
+      "シン"
+    ],
+    "kun_readings": [
+      "こころ",
+      "-ごころ"
+    ],
+    "meanings": [
+      "heart",
+      "mind",
+      "spirit",
+      "heart radical (no. 61)"
+    ],
+    "examples": [
+      {
+        "word": "中心",
+        "reading": "ちゅうしん",
+        "meaning": "center"
+      },
+      {
+        "word": "会心",
+        "reading": "かいしん",
+        "meaning": "congeniality"
+      },
+      {
+        "word": "内心",
+        "reading": "ないしん",
+        "meaning": "inner thoughts"
+      }
+    ]
+  },
+  {
+    "kanji": "配",
+    "lesson": "L17.18",
+    "on_readings": [
+      "ハイ"
+    ],
+    "kun_readings": [
+      "くば.る"
+    ],
+    "meanings": [
+      "distribute",
+      "spouse",
+      "exile",
+      "rationing"
+    ],
+    "examples": [
+      {
+        "word": "分配",
+        "reading": "ぶんぱい",
+        "meaning": "division"
+      },
+      {
+        "word": "勾配",
+        "reading": "こうばい",
+        "meaning": "slope"
+      },
+      {
+        "word": "年配",
+        "reading": "ねんぱい",
+        "meaning": "(approximate) age"
+      }
+    ]
+  },
+  {
+    "kanji": "子",
+    "lesson": "L17.18",
+    "on_readings": [
+      "シ",
+      "ス",
+      "ツ"
+    ],
+    "kun_readings": [
+      "こ",
+      "-こ",
+      "ね"
+    ],
+    "meanings": [
+      "child",
+      "sign of the rat",
+      "11PM-1AM",
+      "first sign of Chinese zodiac"
+    ],
+    "examples": [
+      {
+        "word": "二子",
+        "reading": "ふたご",
+        "meaning": "twins"
+      },
+      {
+        "word": "倚子",
+        "reading": "いす",
+        "meaning": "chair"
+      },
+      {
+        "word": "分子",
+        "reading": "ぶんし",
+        "meaning": "molecule"
+      }
+    ]
+  },
+  {
+    "kanji": "売",
+    "lesson": "L17.18",
+    "on_readings": [
+      "バイ"
+    ],
+    "kun_readings": [
+      "う.る",
+      "う.れる"
+    ],
+    "meanings": [
+      "sell"
+    ],
+    "examples": [
+      {
+        "word": "前売",
+        "reading": "まえうり",
+        "meaning": "advance sale"
+      },
+      {
+        "word": "卸売",
+        "reading": "おろしうり",
+        "meaning": "wholesale"
+      },
+      {
+        "word": "商売",
+        "reading": "しょうばい",
+        "meaning": "trade"
+      }
+    ]
+  },
+  {
+    "kanji": "場",
+    "lesson": "L17.18",
+    "on_readings": [
+      "ジョウ",
+      "チョウ"
+    ],
+    "kun_readings": [
+      "ば"
+    ],
+    "meanings": [
+      "location",
+      "place"
+    ],
+    "examples": [
+      {
+        "word": "乗場",
+        "reading": "のりば",
+        "meaning": "place for boarding vehicles"
+      },
+      {
+        "word": "会場",
+        "reading": "かいじょう",
+        "meaning": "assembly hall"
+      },
+      {
+        "word": "入場",
+        "reading": "にゅうじょう",
+        "meaning": "entrance"
+      }
+    ]
+  },
+  {
+    "kanji": "字",
+    "lesson": "L17.18",
+    "on_readings": [
+      "ジ"
+    ],
+    "kun_readings": [
+      "あざ",
+      "あざな",
+      "-な"
+    ],
+    "meanings": [
+      "character",
+      "letter",
+      "word",
+      "section of village"
+    ],
+    "examples": [
+      {
+        "word": "仮字",
+        "reading": "かな",
+        "meaning": "kana"
+      },
+      {
+        "word": "字引",
+        "reading": "じびき",
+        "meaning": "dictionary"
+      },
+      {
+        "word": "字画",
+        "reading": "じかく",
+        "meaning": "strokes in a Chinese character"
+      }
+    ]
+  },
+  {
+    "kanji": "漢",
+    "lesson": "L17.18",
+    "on_readings": [
+      "カン"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "Sino-",
+      "China"
+    ],
+    "examples": [
+      {
+        "word": "漢和",
+        "reading": "かんわ",
+        "meaning": "China and Japan"
+      },
+      {
+        "word": "漢字",
+        "reading": "かんじ",
+        "meaning": "kanji"
+      },
+      {
+        "word": "漢文",
+        "reading": "かんぶん",
+        "meaning": "Chinese classical writing"
+      }
+    ]
+  },
+  {
+    "kanji": "料",
+    "lesson": "L17.18",
+    "on_readings": [
+      "リョウ"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "fee",
+      "materials"
+    ],
+    "examples": [
+      {
+        "word": "原料",
+        "reading": "げんりょう",
+        "meaning": "raw materials"
+      },
+      {
+        "word": "料理",
+        "reading": "りょうり",
+        "meaning": "cooking"
+      },
+      {
+        "word": "料金",
+        "reading": "りょうきん",
+        "meaning": "fee"
+      }
+    ]
+  },
+  {
+    "kanji": "理",
+    "lesson": "L17.18",
+    "on_readings": [
+      "リ"
+    ],
+    "kun_readings": [
+      "ことわり"
+    ],
+    "meanings": [
+      "logic",
+      "arrangement",
+      "reason",
+      "justice",
+      "truth"
+    ],
+    "examples": [
+      {
+        "word": "代理",
+        "reading": "だいり",
+        "meaning": "representation"
+      },
+      {
+        "word": "修理",
+        "reading": "しゅうり",
+        "meaning": "repair"
+      },
+      {
+        "word": "倫理",
+        "reading": "りんり",
+        "meaning": "ethics"
+      }
+    ]
+  },
+  {
+    "kanji": "主",
+    "lesson": "L17.18",
+    "on_readings": [
+      "シュ",
+      "ス",
+      "シュウ"
+    ],
+    "kun_readings": [
+      "ぬし",
+      "おも",
+      "あるじ"
+    ],
+    "meanings": [
+      "lord",
+      "chief",
+      "master",
+      "main thing",
+      "principal"
+    ],
+    "examples": [
+      {
+        "word": "主に",
+        "reading": "おもに",
+        "meaning": "mainly"
+      },
+      {
+        "word": "主人",
+        "reading": "あるじ",
+        "meaning": "head (of a household)"
+      },
+      {
+        "word": "主人",
+        "reading": "しゅじん",
+        "meaning": "head (of a household)"
+      }
+    ]
+  },
+  {
+    "kanji": "着",
+    "lesson": "L17.18",
+    "on_readings": [
+      "チャク",
+      "ジャク"
+    ],
+    "kun_readings": [
+      "き.る",
+      "き.せる",
+      "つ.く",
+      "つ.ける"
+    ],
+    "meanings": [
+      "don",
+      "arrive",
+      "wear",
+      "counter for suits of clothing"
+    ],
+    "examples": [
+      {
+        "word": "上着",
+        "reading": "うわぎ",
+        "meaning": "coat"
+      },
+      {
+        "word": "下着",
+        "reading": "したぎ",
+        "meaning": "underwear"
+      },
+      {
+        "word": "付着",
+        "reading": "ふちゃく",
+        "meaning": "sticking to"
+      }
+    ]
+  },
+  {
+    "kanji": "新",
+    "lesson": "L17.18",
+    "on_readings": [
+      "シン"
+    ],
+    "kun_readings": [
+      "あたら.しい",
+      "あら.た",
+      "あら-",
+      "にい-"
+    ],
+    "meanings": [
+      "new"
+    ],
+    "examples": [
+      {
+        "word": "新た",
+        "reading": "あらた",
+        "meaning": "new"
+      },
+      {
+        "word": "新人",
+        "reading": "しんじん",
+        "meaning": "newcomer"
+      },
+      {
+        "word": "新刊",
+        "reading": "しんかん",
+        "meaning": "new book"
+      }
+    ]
+  },
+  {
+    "kanji": "古",
+    "lesson": "L17.18",
+    "on_readings": [
+      "コ"
+    ],
+    "kun_readings": [
+      "ふる.い",
+      "ふる-",
+      "-ふる.す"
+    ],
+    "meanings": [
+      "old"
+    ],
+    "examples": [
+      {
+        "word": "中古",
+        "reading": "ちゅうこ",
+        "meaning": "used"
+      },
+      {
+        "word": "古い",
+        "reading": "ふるい",
+        "meaning": "old"
+      },
+      {
+        "word": "古事",
+        "reading": "こじ",
+        "meaning": "historical event"
+      }
+    ]
+  },
+  {
+    "kanji": "持",
+    "lesson": "L17.18",
+    "on_readings": [
+      "ジ"
+    ],
+    "kun_readings": [
+      "も.つ",
+      "-も.ち",
+      "も.てる"
+    ],
+    "meanings": [
+      "hold",
+      "have"
+    ],
+    "examples": [
+      {
+        "word": "受持",
+        "reading": "うけもち",
+        "meaning": "charge (of something)"
+      },
+      {
+        "word": "持ち",
+        "reading": "もち",
+        "meaning": "having"
+      },
+      {
+        "word": "持つ",
+        "reading": "もつ",
+        "meaning": "to hold (in one's hand)"
+      }
+    ]
+  },
+  {
+    "kanji": "電",
+    "lesson": "L19.20",
+    "on_readings": [
+      "デン"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "electricity"
+    ],
+    "examples": [
+      {
+        "word": "停電",
+        "reading": "ていでん",
+        "meaning": "power outage"
+      },
+      {
+        "word": "発電",
+        "reading": "はつでん",
+        "meaning": "generation of electricity"
+      },
+      {
+        "word": "發電",
+        "reading": "はつでん",
+        "meaning": "generation of electricity"
+      }
+    ]
+  },
+  {
+    "kanji": "話",
+    "lesson": "L19.20",
+    "on_readings": [
+      "ワ"
+    ],
+    "kun_readings": [
+      "はな.す",
+      "はなし"
+    ],
+    "meanings": [
+      "tale",
+      "talk"
+    ],
+    "examples": [
+      {
+        "word": "世話",
+        "reading": "せわ",
+        "meaning": "care"
+      },
+      {
+        "word": "会話",
+        "reading": "かいわ",
+        "meaning": "conversation"
+      },
+      {
+        "word": "実話",
+        "reading": "じつわ",
+        "meaning": "true story"
+      }
+    ]
+  },
+  {
+    "kanji": "音",
+    "lesson": "L19.20",
+    "on_readings": [
+      "オン",
+      "イン",
+      "-ノン"
+    ],
+    "kun_readings": [
+      "おと",
+      "ね"
+    ],
+    "meanings": [
+      "sound",
+      "noise"
+    ],
+    "examples": [
+      {
+        "word": "低音",
+        "reading": "ていおん",
+        "meaning": "low tone"
+      },
+      {
+        "word": "同音",
+        "reading": "どうおん",
+        "meaning": "homophony"
+      },
+      {
+        "word": "弱音",
+        "reading": "よわね",
+        "meaning": "feeble complaint"
+      }
+    ]
+  },
+  {
+    "kanji": "楽",
+    "lesson": "L19.20",
+    "on_readings": [
+      "ガク",
+      "ラク",
+      "ゴウ"
+    ],
+    "kun_readings": [
+      "たの.しい",
+      "たの.しむ",
+      "この.む"
+    ],
+    "meanings": [
+      "music",
+      "comfort",
+      "ease"
+    ],
+    "examples": [
+      {
+        "word": "娯楽",
+        "reading": "ごらく",
+        "meaning": "amusement"
+      },
+      {
+        "word": "快楽",
+        "reading": "かいらく",
+        "meaning": "pleasure"
+      },
+      {
+        "word": "極楽",
+        "reading": "ごくらく",
+        "meaning": "Sukhavati (Amitabha's Pure Land)"
+      }
+    ]
+  },
+  {
+    "kanji": "歌",
+    "lesson": "L19.20",
+    "on_readings": [
+      "カ"
+    ],
+    "kun_readings": [
+      "うた",
+      "うた.う"
+    ],
+    "meanings": [
+      "song",
+      "sing"
+    ],
+    "examples": [
+      {
+        "word": "倭歌",
+        "reading": "わか",
+        "meaning": "waka"
+      },
+      {
+        "word": "和歌",
+        "reading": "わか",
+        "meaning": "waka"
+      },
+      {
+        "word": "歌う",
+        "reading": "うたう",
+        "meaning": "to sing"
+      }
+    ]
+  },
+  {
+    "kanji": "度",
+    "lesson": "L19.20",
+    "on_readings": [
+      "ド",
+      "ト",
+      "タク"
+    ],
+    "kun_readings": [
+      "たび",
+      "-た.い"
+    ],
+    "meanings": [
+      "degrees",
+      "occurrence",
+      "time",
+      "counter for occurrences",
+      "consider",
+      "attitude"
+    ],
+    "examples": [
+      {
+        "word": "丁度",
+        "reading": "ちょうど",
+        "meaning": "exactly"
+      },
+      {
+        "word": "二度",
+        "reading": "ふたたび",
+        "meaning": "again"
+      },
+      {
+        "word": "今度",
+        "reading": "こんど",
+        "meaning": "this time"
+      }
+    ]
+  },
+  {
+    "kanji": "教",
+    "lesson": "L19.20",
+    "on_readings": [
+      "キョウ"
+    ],
+    "kun_readings": [
+      "おし.える",
+      "おそ.わる"
+    ],
+    "meanings": [
+      "teach",
+      "faith",
+      "doctrine"
+    ],
+    "examples": [
+      {
+        "word": "仏教",
+        "reading": "ぶっきょう",
+        "meaning": "Buddhism"
+      },
+      {
+        "word": "佛教",
+        "reading": "ぶっきょう",
+        "meaning": "Buddhism"
+      },
+      {
+        "word": "宗教",
+        "reading": "しゅうきょう",
+        "meaning": "religion"
+      }
+    ]
+  },
+  {
+    "kanji": "習",
+    "lesson": "L19.20",
+    "on_readings": [
+      "シュウ",
+      "ジュ"
+    ],
+    "kun_readings": [
+      "なら.う",
+      "なら.い"
+    ],
+    "meanings": [
+      "learn"
+    ],
+    "examples": [
+      {
+        "word": "予習",
+        "reading": "よしゅう",
+        "meaning": "preparation for a lesson"
+      },
+      {
+        "word": "学習",
+        "reading": "がくしゅう",
+        "meaning": "learning"
+      },
+      {
+        "word": "學習",
+        "reading": "がくしゅう",
+        "meaning": "learning"
+      }
+    ]
+  },
+  {
+    "kanji": "貸",
+    "lesson": "L19.20",
+    "on_readings": [
+      "タイ"
+    ],
+    "kun_readings": [
+      "か.す",
+      "か.し-",
+      "かし-"
+    ],
+    "meanings": [
+      "lend"
+    ],
+    "examples": [
+      {
+        "word": "貸し",
+        "reading": "かし",
+        "meaning": "loan"
+      },
+      {
+        "word": "貸す",
+        "reading": "かす",
+        "meaning": "to lend"
+      },
+      {
+        "word": "貸借",
+        "reading": "たいしゃく",
+        "meaning": "loan"
+      }
+    ]
+  },
+  {
+    "kanji": "借",
+    "lesson": "L19.20",
+    "on_readings": [
+      "シャク"
+    ],
+    "kun_readings": [
+      "か.りる"
+    ],
+    "meanings": [
+      "borrow",
+      "rent"
+    ],
+    "examples": [
+      {
+        "word": "借り",
+        "reading": "かり",
+        "meaning": "borrowing"
+      },
+      {
+        "word": "借金",
+        "reading": "しゃっきん",
+        "meaning": "debt"
+      },
+      {
+        "word": "貸借",
+        "reading": "たいしゃく",
+        "meaning": "loan"
+      }
+    ]
+  },
+  {
+    "kanji": "送",
+    "lesson": "L19.20",
+    "on_readings": [
+      "ソウ"
+    ],
+    "kun_readings": [
+      "おく.る"
+    ],
+    "meanings": [
+      "escort",
+      "send"
+    ],
+    "examples": [
+      {
+        "word": "放送",
+        "reading": "ほうそう",
+        "meaning": "broadcasting"
+      },
+      {
+        "word": "発送",
+        "reading": "はっそう",
+        "meaning": "sending"
+      },
+      {
+        "word": "輸送",
+        "reading": "ゆそう",
+        "meaning": "transport"
+      }
+    ]
+  },
+  {
+    "kanji": "強",
+    "lesson": "L19.20",
+    "on_readings": [
+      "キョウ",
+      "ゴウ"
+    ],
+    "kun_readings": [
+      "つよ.い",
+      "つよ.まる",
+      "つよ.める",
+      "し.いる",
+      "こわ.い"
+    ],
+    "meanings": [
+      "strong"
+    ],
+    "examples": [
+      {
+        "word": "勉強",
+        "reading": "べんきょう",
+        "meaning": "study"
+      },
+      {
+        "word": "強い",
+        "reading": "つよい",
+        "meaning": "strong"
+      },
+      {
+        "word": "強き",
+        "reading": "つよき",
+        "meaning": "confident"
+      }
+    ]
+  },
+  {
+    "kanji": "勉",
+    "lesson": "L19.20",
+    "on_readings": [
+      "ベン"
+    ],
+    "kun_readings": [
+      "つと.める"
+    ],
+    "meanings": [
+      "exertion",
+      "endeavour",
+      "encourage",
+      "strive",
+      "make effort",
+      "diligent"
+    ],
+    "examples": [
+      {
+        "word": "勉学",
+        "reading": "べんがく",
+        "meaning": "study"
+      },
+      {
+        "word": "勉強",
+        "reading": "べんきょう",
+        "meaning": "study"
+      },
+      {
+        "word": "勤勉",
+        "reading": "きんべん",
+        "meaning": "diligent"
+      }
+    ]
+  },
+  {
+    "kanji": "旅",
+    "lesson": "L19.20",
+    "on_readings": [
+      "リョ"
+    ],
+    "kun_readings": [
+      "たび"
+    ],
+    "meanings": [
+      "trip",
+      "travel"
+    ],
+    "examples": [
+      {
+        "word": "旅券",
+        "reading": "りょけん",
+        "meaning": "passport"
+      },
+      {
+        "word": "旅客",
+        "reading": "りょかく",
+        "meaning": "passenger"
+      },
+      {
+        "word": "旅行",
+        "reading": "りょこう",
+        "meaning": "travel"
+      }
+    ]
+  },
+  {
+    "kanji": "室",
+    "lesson": "L19.20",
+    "on_readings": [
+      "シツ"
+    ],
+    "kun_readings": [
+      "むろ"
+    ],
+    "meanings": [
+      "room",
+      "apartment",
+      "chamber",
+      "greenhouse",
+      "cellar"
+    ],
+    "examples": [
+      {
+        "word": "入室",
+        "reading": "にゅうしつ",
+        "meaning": "entering a room"
+      },
+      {
+        "word": "和室",
+        "reading": "わしつ",
+        "meaning": "Japanese-style room"
+      },
+      {
+        "word": "客室",
+        "reading": "きゃくしつ",
+        "meaning": "guest room (at a hotel)"
+      }
+    ]
+  },
+  {
+    "kanji": "登",
+    "lesson": "L19.20",
+    "on_readings": [
+      "トウ",
+      "ト",
+      "ドウ",
+      "ショウ",
+      "チョウ"
+    ],
+    "kun_readings": [
+      "のぼ.る",
+      "あ.がる"
+    ],
+    "meanings": [
+      "ascend",
+      "climb up"
+    ],
+    "examples": [
+      {
+        "word": "登り",
+        "reading": "のぼり",
+        "meaning": "ascent"
+      },
+      {
+        "word": "登る",
+        "reading": "のぼる",
+        "meaning": "to ascend"
+      },
+      {
+        "word": "登場",
+        "reading": "とうじょう",
+        "meaning": "entrance (on the stage)"
+      }
+    ]
+  },
+  {
+    "kanji": "不",
+    "lesson": "L21.22",
+    "on_readings": [
+      "フ",
+      "ブ"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "negative",
+      "non-",
+      "bad",
+      "ugly",
+      "clumsy"
+    ],
+    "examples": [
+      {
+        "word": "不作",
+        "reading": "ふさく",
+        "meaning": "poor crop"
+      },
+      {
+        "word": "不便",
+        "reading": "ふべん",
+        "meaning": "inconvenience"
+      },
+      {
+        "word": "不信",
+        "reading": "ふしん",
+        "meaning": "distrust"
+      }
+    ]
+  },
+  {
+    "kanji": "始",
+    "lesson": "L21.22",
+    "on_readings": [
+      "シ"
+    ],
+    "kun_readings": [
+      "はじ.める",
+      "-はじ.める",
+      "はじ.まる"
+    ],
+    "meanings": [
+      "commence",
+      "begin"
+    ],
+    "examples": [
+      {
+        "word": "原始",
+        "reading": "げんし",
+        "meaning": "origin"
+      },
+      {
+        "word": "始め",
+        "reading": "はじめ",
+        "meaning": "beginning"
+      },
+      {
+        "word": "始末",
+        "reading": "しまつ",
+        "meaning": "management"
+      }
+    ]
+  },
+  {
+    "kanji": "言",
+    "lesson": "L21.22",
+    "on_readings": [
+      "ゲン",
+      "ゴン"
+    ],
+    "kun_readings": [
+      "い.う",
+      "こと"
+    ],
+    "meanings": [
+      "say",
+      "word"
+    ],
+    "examples": [
+      {
+        "word": "一言",
+        "reading": "ひとこと",
+        "meaning": "single word"
+      },
+      {
+        "word": "予言",
+        "reading": "よげん",
+        "meaning": "prediction"
+      },
+      {
+        "word": "伝言",
+        "reading": "でんごん",
+        "meaning": "(verbal) message"
+      }
+    ]
+  },
+  {
+    "kanji": "意",
+    "lesson": "L21.22",
+    "on_readings": [
+      "イ"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "idea",
+      "mind",
+      "heart",
+      "taste",
+      "thought",
+      "desire",
+      "care",
+      "liking"
+    ],
+    "examples": [
+      {
+        "word": "不意",
+        "reading": "ふい",
+        "meaning": "sudden"
+      },
+      {
+        "word": "任意",
+        "reading": "にんい",
+        "meaning": "optional"
+      },
+      {
+        "word": "厚意",
+        "reading": "こうい",
+        "meaning": "kindness (shown by others)"
+      }
+    ]
+  },
+  {
+    "kanji": "事",
+    "lesson": "L21.22",
+    "on_readings": [
+      "ジ",
+      "ズ"
+    ],
+    "kun_readings": [
+      "こと",
+      "つか.う",
+      "つか.える"
+    ],
+    "meanings": [
+      "matter",
+      "thing",
+      "fact",
+      "business",
+      "reason",
+      "possibly"
+    ],
+    "examples": [
+      {
+        "word": "万事",
+        "reading": "ばんじ",
+        "meaning": "all"
+      },
+      {
+        "word": "事件",
+        "reading": "じけん",
+        "meaning": "event"
+      },
+      {
+        "word": "事体",
+        "reading": "じたい",
+        "meaning": "situation"
+      }
+    ]
+  },
+  {
+    "kanji": "仕",
+    "lesson": "L21.22",
+    "on_readings": [
+      "シ",
+      "ジ"
+    ],
+    "kun_readings": [
+      "つか.える"
+    ],
+    "meanings": [
+      "attend",
+      "doing",
+      "official",
+      "serve"
+    ],
+    "examples": [
+      {
+        "word": "仕上",
+        "reading": "しあげ",
+        "meaning": "finish"
+      },
+      {
+        "word": "仕事",
+        "reading": "しごと",
+        "meaning": "work"
+      },
+      {
+        "word": "仕入",
+        "reading": "しいれ",
+        "meaning": "buying (of stock, materials, etc.)"
+      }
+    ]
+  },
+  {
+    "kanji": "病",
+    "lesson": "L21.22",
+    "on_readings": [
+      "ビョウ",
+      "ヘイ"
+    ],
+    "kun_readings": [
+      "や.む",
+      "-や.み",
+      "やまい"
+    ],
+    "meanings": [
+      "ill",
+      "sick"
+    ],
+    "examples": [
+      {
+        "word": "急病",
+        "reading": "きゅうびょう",
+        "meaning": "sudden illness"
+      },
+      {
+        "word": "憶病",
+        "reading": "おくびょう",
+        "meaning": "cowardly"
+      },
+      {
+        "word": "病い",
+        "reading": "やまい",
+        "meaning": "illness"
+      }
+    ]
+  },
+  {
+    "kanji": "院",
+    "lesson": "L21.22",
+    "on_readings": [
+      "イン"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "Inst.",
+      "institution",
+      "temple",
+      "mansion",
+      "school"
+    ],
+    "examples": [
+      {
+        "word": "入院",
+        "reading": "にゅういん",
+        "meaning": "hospitalization"
+      },
+      {
+        "word": "寺院",
+        "reading": "じいん",
+        "meaning": "Buddhist temple"
+      },
+      {
+        "word": "病院",
+        "reading": "びょういん",
+        "meaning": "hospital"
+      }
+    ]
+  },
+  {
+    "kanji": "医",
+    "lesson": "L21.22",
+    "on_readings": [
+      "イ"
+    ],
+    "kun_readings": [
+      "い.やす",
+      "い.する",
+      "くすし"
+    ],
+    "meanings": [
+      "doctor",
+      "medicine"
+    ],
+    "examples": [
+      {
+        "word": "医学",
+        "reading": "いがく",
+        "meaning": "medicine"
+      },
+      {
+        "word": "医師",
+        "reading": "いし",
+        "meaning": "doctor"
+      },
+      {
+        "word": "医療",
+        "reading": "いりょう",
+        "meaning": "medical treatment"
+      }
+    ]
+  },
+  {
+    "kanji": "者",
+    "lesson": "L21.22",
+    "on_readings": [
+      "シャ"
+    ],
+    "kun_readings": [
+      "もの"
+    ],
+    "meanings": [
+      "someone",
+      "person"
+    ],
+    "examples": [
+      {
+        "word": "両者",
+        "reading": "りょうしゃ",
+        "meaning": "pair"
+      },
+      {
+        "word": "他者",
+        "reading": "たしゃ",
+        "meaning": "another person"
+      },
+      {
+        "word": "作者",
+        "reading": "さくしゃ",
+        "meaning": "creator (of a work)"
+      }
+    ]
+  },
+  {
+    "kanji": "堂",
+    "lesson": "L21.22",
+    "on_readings": [
+      "ドウ"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "public chamber",
+      "hall"
+    ],
+    "examples": [
+      {
+        "word": "堂々",
+        "reading": "どうどう",
+        "meaning": "magnificent"
+      },
+      {
+        "word": "堂堂",
+        "reading": "どうどう",
+        "meaning": "magnificent"
+      },
+      {
+        "word": "講堂",
+        "reading": "こうどう",
+        "meaning": "auditorium"
+      }
+    ]
+  },
+  {
+    "kanji": "屋",
+    "lesson": "L21.22",
+    "on_readings": [
+      "オク"
+    ],
+    "kun_readings": [
+      "や"
+    ],
+    "meanings": [
+      "roof",
+      "house",
+      "shop",
+      "dealer",
+      "seller"
+    ],
+    "examples": [
+      {
+        "word": "問屋",
+        "reading": "とんや",
+        "meaning": "wholesale store"
+      },
+      {
+        "word": "大屋",
+        "reading": "おおや",
+        "meaning": "landlord"
+      },
+      {
+        "word": "家屋",
+        "reading": "かおく",
+        "meaning": "house"
+      }
+    ]
+  },
+  {
+    "kanji": "用",
+    "lesson": "L21.22",
+    "on_readings": [
+      "ヨウ"
+    ],
+    "kun_readings": [
+      "もち.いる"
+    ],
+    "meanings": [
+      "utilize",
+      "business",
+      "service",
+      "use",
+      "employ"
+    ],
+    "examples": [
+      {
+        "word": "乱用",
+        "reading": "らんよう",
+        "meaning": "abuse"
+      },
+      {
+        "word": "代用",
+        "reading": "だいよう",
+        "meaning": "substitution"
+      },
+      {
+        "word": "作用",
+        "reading": "さよう",
+        "meaning": "action"
+      }
+    ]
+  },
+  {
+    "kanji": "有",
+    "lesson": "L21.22",
+    "on_readings": [
+      "ユウ",
+      "ウ"
+    ],
+    "kun_readings": [
+      "あ.る"
+    ],
+    "meanings": [
+      "possess",
+      "have",
+      "exist",
+      "happen",
+      "occur",
+      "approx"
+    ],
+    "examples": [
+      {
+        "word": "共有",
+        "reading": "きょうゆう",
+        "meaning": "joint ownership"
+      },
+      {
+        "word": "固有",
+        "reading": "こゆう",
+        "meaning": "characteristic (of)"
+      },
+      {
+        "word": "国有",
+        "reading": "こくゆう",
+        "meaning": "national ownership"
+      }
+    ]
+  },
+  {
+    "kanji": "店",
+    "lesson": "L21.22",
+    "on_readings": [
+      "テン"
+    ],
+    "kun_readings": [
+      "みせ",
+      "たな"
+    ],
+    "meanings": [
+      "store",
+      "shop"
+    ],
+    "examples": [
+      {
+        "word": "商店",
+        "reading": "しょうてん",
+        "meaning": "shop"
+      },
+      {
+        "word": "売店",
+        "reading": "ばいてん",
+        "meaning": "stand"
+      },
+      {
+        "word": "店員",
+        "reading": "てんいん",
+        "meaning": "employee (of a store)"
+      }
+    ]
+  },
+  {
+    "kanji": "民",
+    "lesson": "L21.22",
+    "on_readings": [
+      "ミン"
+    ],
+    "kun_readings": [
+      "たみ"
+    ],
+    "meanings": [
+      "people",
+      "nation",
+      "subjects"
+    ],
+    "examples": [
+      {
+        "word": "人民",
+        "reading": "じんみん",
+        "meaning": "the people"
+      },
+      {
+        "word": "住民",
+        "reading": "じゅうみん",
+        "meaning": "inhabitant"
+      },
+      {
+        "word": "国民",
+        "reading": "こくみん",
+        "meaning": "people (of a country)"
+      }
+    ]
+  },
+  {
+    "kanji": "正",
+    "lesson": "L23.24",
+    "on_readings": [
+      "セイ",
+      "ショウ"
+    ],
+    "kun_readings": [
+      "ただ.しい",
+      "ただ.す",
+      "まさ",
+      "まさ.に"
+    ],
+    "meanings": [
+      "correct",
+      "justice",
+      "righteous",
+      "10**40"
+    ],
+    "examples": [
+      {
+        "word": "不正",
+        "reading": "ふせい",
+        "meaning": "injustice"
+      },
+      {
+        "word": "修正",
+        "reading": "しゅうせい",
+        "meaning": "amendment"
+      },
+      {
+        "word": "公正",
+        "reading": "こうせい",
+        "meaning": "justice"
+      }
+    ]
+  },
+  {
+    "kanji": "銀",
+    "lesson": "L23.24",
+    "on_readings": [
+      "ギン"
+    ],
+    "kun_readings": [
+      "しろがね"
+    ],
+    "meanings": [
+      "silver"
+    ],
+    "examples": [
+      {
+        "word": "賃銀",
+        "reading": "ちんぎん",
+        "meaning": "wages"
+      },
+      {
+        "word": "銀持",
+        "reading": "かねもち",
+        "meaning": "rich person"
+      },
+      {
+        "word": "銀河",
+        "reading": "ぎんが",
+        "meaning": "Milky Way"
+      }
+    ]
+  },
+  {
+    "kanji": "図",
+    "lesson": "L23.24",
+    "on_readings": [
+      "ズ",
+      "ト"
+    ],
+    "kun_readings": [
+      "え",
+      "はか.る"
+    ],
+    "meanings": [
+      "map",
+      "drawing",
+      "plan",
+      "extraordinary",
+      "audacious"
+    ],
+    "examples": [
+      {
+        "word": "不図",
+        "reading": "ふと",
+        "meaning": "suddenly"
+      },
+      {
+        "word": "合図",
+        "reading": "あいず",
+        "meaning": "sign"
+      },
+      {
+        "word": "図る",
+        "reading": "はかる",
+        "meaning": "to plan"
+      }
+    ]
+  },
+  {
+    "kanji": "館",
+    "lesson": "L23.24",
+    "on_readings": [
+      "カン"
+    ],
+    "kun_readings": [
+      "やかた",
+      "たて"
+    ],
+    "meanings": [
+      "building",
+      "mansion",
+      "large building",
+      "palace"
+    ],
+    "examples": [
+      {
+        "word": "旅館",
+        "reading": "りょかん",
+        "meaning": "ryokan"
+      },
+      {
+        "word": "公民館",
+        "reading": "こうみんかん",
+        "meaning": "public hall"
+      },
+      {
+        "word": "博物館",
+        "reading": "はくぶつかん",
+        "meaning": "museum"
+      }
+    ]
+  },
+  {
+    "kanji": "道",
+    "lesson": "L23.24",
+    "on_readings": [
+      "ドウ",
+      "トウ"
+    ],
+    "kun_readings": [
+      "みち",
+      "いう"
+    ],
+    "meanings": [
+      "road-way",
+      "street",
+      "district",
+      "journey",
+      "course",
+      "moral",
+      "teachings"
+    ],
+    "examples": [
+      {
+        "word": "中道",
+        "reading": "ちゅうどう",
+        "meaning": "middle of the road"
+      },
+      {
+        "word": "剣道",
+        "reading": "けんどう",
+        "meaning": "kendo"
+      },
+      {
+        "word": "国道",
+        "reading": "こくどう",
+        "meaning": "national road"
+      }
+    ]
+  },
+  {
+    "kanji": "自",
+    "lesson": "L23.24",
+    "on_readings": [
+      "ジ",
+      "シ"
+    ],
+    "kun_readings": [
+      "みずか.ら",
+      "おの.ずから",
+      "おの.ずと"
+    ],
+    "meanings": [
+      "oneself"
+    ],
+    "examples": [
+      {
+        "word": "各自",
+        "reading": "かくじ",
+        "meaning": "each (person)"
+      },
+      {
+        "word": "独自",
+        "reading": "どくじ",
+        "meaning": "original"
+      },
+      {
+        "word": "自ら",
+        "reading": "おのずから",
+        "meaning": "naturally"
+      }
+    ]
+  },
+  {
+    "kanji": "動",
+    "lesson": "L23.24",
+    "on_readings": [
+      "ドウ"
+    ],
+    "kun_readings": [
+      "うご.く",
+      "うご.かす"
+    ],
+    "meanings": [
+      "move",
+      "motion",
+      "change",
+      "confusion",
+      "shift",
+      "shake"
+    ],
+    "examples": [
+      {
+        "word": "作動",
+        "reading": "さどう",
+        "meaning": "operation"
+      },
+      {
+        "word": "労動",
+        "reading": "ろうどう",
+        "meaning": "labor"
+      },
+      {
+        "word": "動き",
+        "reading": "うごき",
+        "meaning": "movement"
+      }
+    ]
+  },
+  {
+    "kanji": "建",
+    "lesson": "L23.24",
+    "on_readings": [
+      "ケン",
+      "コン"
+    ],
+    "kun_readings": [
+      "た.てる",
+      "た.て",
+      "-だ.て",
+      "た.つ"
+    ],
+    "meanings": [
+      "build"
+    ],
+    "examples": [
+      {
+        "word": "再建",
+        "reading": "さいけん",
+        "meaning": "rebuilding"
+      },
+      {
+        "word": "建つ",
+        "reading": "たつ",
+        "meaning": "to be erected"
+      },
+      {
+        "word": "建前",
+        "reading": "たてまえ",
+        "meaning": "face"
+      }
+    ]
+  },
+  {
+    "kanji": "特",
+    "lesson": "L23.24",
+    "on_readings": [
+      "トク"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "special"
+    ],
+    "examples": [
+      {
+        "word": "特に",
+        "reading": "とくに",
+        "meaning": "particularly"
+      },
+      {
+        "word": "特別",
+        "reading": "とくべつ",
+        "meaning": "special"
+      },
+      {
+        "word": "特売",
+        "reading": "とくばい",
+        "meaning": "special sale"
+      }
+    ]
+  },
+  {
+    "kanji": "終",
+    "lesson": "L23.24",
+    "on_readings": [
+      "シュウ"
+    ],
+    "kun_readings": [
+      "お.わる",
+      "-お.わる",
+      "おわ.る",
+      "お.える",
+      "つい",
+      "つい.に"
+    ],
+    "meanings": [
+      "end",
+      "finish"
+    ],
+    "examples": [
+      {
+        "word": "始終",
+        "reading": "しじゅう",
+        "meaning": "continuously"
+      },
+      {
+        "word": "最終",
+        "reading": "さいしゅう",
+        "meaning": "last"
+      },
+      {
+        "word": "終う",
+        "reading": "しまう",
+        "meaning": "to finish"
+      }
+    ]
+  },
+  {
+    "kanji": "駅",
+    "lesson": "L23.24",
+    "on_readings": [
+      "エキ"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "station"
+    ],
+    "examples": [
+      {
+        "word": "駅前",
+        "reading": "えきまえ",
+        "meaning": "in front of a station"
+      },
+      {
+        "word": "駅員",
+        "reading": "えきいん",
+        "meaning": "(train) station attendant"
+      },
+      {
+        "word": "駅弁",
+        "reading": "えきべん",
+        "meaning": "boxed lunch bought at a station (often a local specialty)"
+      }
+    ]
+  },
+  {
+    "kanji": "写",
+    "lesson": "L23.24",
+    "on_readings": [
+      "シャ",
+      "ジャ"
+    ],
+    "kun_readings": [
+      "うつ.す",
+      "うつ.る",
+      "うつ-",
+      "うつ.し"
+    ],
+    "meanings": [
+      "copy",
+      "be photographed",
+      "describe"
+    ],
+    "examples": [
+      {
+        "word": "写す",
+        "reading": "うつす",
+        "meaning": "to copy"
+      },
+      {
+        "word": "写る",
+        "reading": "うつる",
+        "meaning": "to be photographed"
+      },
+      {
+        "word": "写生",
+        "reading": "しゃせい",
+        "meaning": "sketching"
+      }
+    ]
+  },
+  {
+    "kanji": "真",
+    "lesson": "L23.24",
+    "on_readings": [
+      "シン"
+    ],
+    "kun_readings": [
+      "ま",
+      "ま-",
+      "まこと"
+    ],
+    "meanings": [
+      "true",
+      "reality",
+      "Buddhist sect"
+    ],
+    "examples": [
+      {
+        "word": "写真",
+        "reading": "しゃしん",
+        "meaning": "photograph"
+      },
+      {
+        "word": "寫真",
+        "reading": "しゃしん",
+        "meaning": "photograph"
+      },
+      {
+        "word": "真に",
+        "reading": "まことに",
+        "meaning": "really"
+      }
+    ]
+  },
+  {
+    "kanji": "牛",
+    "lesson": "L23.24",
+    "on_readings": [
+      "ギュウ"
+    ],
+    "kun_readings": [
+      "うし"
+    ],
+    "meanings": [
+      "cow"
+    ],
+    "examples": [
+      {
+        "word": "仔牛",
+        "reading": "こうし",
+        "meaning": "calf"
+      },
+      {
+        "word": "子牛",
+        "reading": "こうし",
+        "meaning": "calf"
+      },
+      {
+        "word": "小牛",
+        "reading": "こうし",
+        "meaning": "calf"
+      }
+    ]
+  },
+  {
+    "kanji": "林",
+    "lesson": "L23.24",
+    "on_readings": [
+      "リン"
+    ],
+    "kun_readings": [
+      "はやし"
+    ],
+    "meanings": [
+      "grove",
+      "forest"
+    ],
+    "examples": [
+      {
+        "word": "山林",
+        "reading": "さんりん",
+        "meaning": "mountain forest"
+      },
+      {
+        "word": "林業",
+        "reading": "りんぎょう",
+        "meaning": "forestry"
+      },
+      {
+        "word": "林檎",
+        "reading": "りんご",
+        "meaning": "apple (fruit)"
+      }
+    ]
+  },
+  {
+    "kanji": "森",
+    "lesson": "L23.24",
+    "on_readings": [
+      "シン"
+    ],
+    "kun_readings": [
+      "もり"
+    ],
+    "meanings": [
+      "forest",
+      "woods"
+    ],
+    "examples": [
+      {
+        "word": "森林",
+        "reading": "しんりん",
+        "meaning": "forest"
+      },
+      {
+        "word": "大森",
+        "reading": "おおもり",
+        "meaning": "large forest"
+      },
+      {
+        "word": "森々",
+        "reading": "しんしん",
+        "meaning": "dense with trees"
+      }
+    ]
+  },
+  {
+    "kanji": "田",
+    "lesson": "L25",
+    "on_readings": [
+      "デン"
+    ],
+    "kun_readings": [
+      "た"
+    ],
+    "meanings": [
+      "rice field",
+      "rice paddy"
+    ],
+    "examples": [
+      {
+        "word": "水田",
+        "reading": "すいでん",
+        "meaning": "(water-filled) paddy field"
+      },
+      {
+        "word": "油田",
+        "reading": "ゆでん",
+        "meaning": "oil field"
+      },
+      {
+        "word": "田園",
+        "reading": "でんえん",
+        "meaning": "the country"
+      }
+    ]
+  },
+  {
+    "kanji": "考",
+    "lesson": "L25",
+    "on_readings": [
+      "コウ"
+    ],
+    "kun_readings": [
+      "かんが.える",
+      "かんが.え"
+    ],
+    "meanings": [
+      "consider",
+      "think over"
+    ],
+    "examples": [
+      {
+        "word": "備考",
+        "reading": "びこう",
+        "meaning": "note (for reference)"
+      },
+      {
+        "word": "参考",
+        "reading": "さんこう",
+        "meaning": "reference"
+      },
+      {
+        "word": "參考",
+        "reading": "さんこう",
+        "meaning": "reference"
+      }
+    ]
+  },
+  {
+    "kanji": "親",
+    "lesson": "L25",
+    "on_readings": [
+      "シン"
+    ],
+    "kun_readings": [
+      "おや",
+      "おや-",
+      "した.しい",
+      "した.しむ"
+    ],
+    "meanings": [
+      "parent",
+      "intimacy",
+      "relative",
+      "familiarity",
+      "dealer (cards)"
+    ],
+    "examples": [
+      {
+        "word": "両親",
+        "reading": "りょうしん",
+        "meaning": "parents"
+      },
+      {
+        "word": "母親",
+        "reading": "ははおや",
+        "meaning": "mother"
+      },
+      {
+        "word": "父親",
+        "reading": "ちちおや",
+        "meaning": "father"
+      }
+    ]
+  },
+  {
+    "kanji": "切",
+    "lesson": "L25",
+    "on_readings": [
+      "セツ",
+      "サイ"
+    ],
+    "kun_readings": [
+      "き.る",
+      "-き.る",
+      "き.り",
+      "-き.り",
+      "-ぎ.り",
+      "き.れる",
+      "-き.れる",
+      "き.れ",
+      "-き.れ",
+      "-ぎ.れ"
+    ],
+    "meanings": [
+      "cut",
+      "cutoff",
+      "be sharp"
+    ],
+    "examples": [
+      {
+        "word": "〆切",
+        "reading": "しめきり",
+        "meaning": "deadline"
+      },
+      {
+        "word": "一切",
+        "reading": "いっさい",
+        "meaning": "all"
+      },
+      {
+        "word": "切り",
+        "reading": "きり",
+        "meaning": "end"
+      }
+    ]
+  },
+  {
+    "kanji": "試",
+    "lesson": "L25",
+    "on_readings": [
+      "シ"
+    ],
+    "kun_readings": [
+      "こころ.みる",
+      "ため.す"
+    ],
+    "meanings": [
+      "test",
+      "try",
+      "attempt",
+      "experiment",
+      "ordeal"
+    ],
+    "examples": [
+      {
+        "word": "入試",
+        "reading": "にゅうし",
+        "meaning": "entrance examination"
+      },
+      {
+        "word": "試し",
+        "reading": "ためし",
+        "meaning": "trial"
+      },
+      {
+        "word": "試す",
+        "reading": "ためす",
+        "meaning": "to try (out)"
+      }
+    ]
+  },
+  {
+    "kanji": "験",
+    "lesson": "L25",
+    "on_readings": [
+      "ケン",
+      "ゲン"
+    ],
+    "kun_readings": [
+      "あかし",
+      "しるし",
+      "ため.す",
+      "ためし"
+    ],
+    "meanings": [
+      "verification",
+      "effect",
+      "testing"
+    ],
+    "examples": [
+      {
+        "word": "体験",
+        "reading": "たいけん",
+        "meaning": "(practical) experience"
+      },
+      {
+        "word": "受験",
+        "reading": "じゅけん",
+        "meaning": "taking an examination (esp. for entrance to a school or university)"
+      },
+      {
+        "word": "実験",
+        "reading": "じっけん",
+        "meaning": "experiment"
+      }
+    ]
+  },
+  {
+    "kanji": "部",
+    "lesson": "L25",
+    "on_readings": [
+      "ブ"
+    ],
+    "kun_readings": [
+      "-べ"
+    ],
+    "meanings": [
+      "section",
+      "bureau",
+      "dept",
+      "class",
+      "copy",
+      "part",
+      "portion",
+      "counter for copies of a newspaper or magazine"
+    ],
+    "examples": [
+      {
+        "word": "一部",
+        "reading": "いちぶ",
+        "meaning": "one part"
+      },
+      {
+        "word": "全部",
+        "reading": "ぜんぶ",
+        "meaning": "all"
+      },
+      {
+        "word": "内部",
+        "reading": "ないぶ",
+        "meaning": "interior"
+      }
+    ]
+  },
+  {
+    "kanji": "文",
+    "lesson": "L25",
+    "on_readings": [
+      "ブン",
+      "モン"
+    ],
+    "kun_readings": [
+      "ふみ",
+      "あや"
+    ],
+    "meanings": [
+      "sentence",
+      "literature",
+      "style",
+      "art",
+      "decoration",
+      "figures",
+      "plan",
+      "literary radical (no. 67)"
+    ],
+    "examples": [
+      {
+        "word": "作文",
+        "reading": "さくぶん",
+        "meaning": "writing (an essay, prose, etc.)"
+      },
+      {
+        "word": "例文",
+        "reading": "れいぶん",
+        "meaning": "example sentence"
+      },
+      {
+        "word": "学文",
+        "reading": "がくもん",
+        "meaning": "study"
+      }
+    ]
+  },
+  {
+    "kanji": "歳",
+    "lesson": "L25",
+    "on_readings": [
+      "サイ",
+      "セイ"
+    ],
+    "kun_readings": [
+      "とし",
+      "とせ",
+      "よわい"
+    ],
+    "meanings": [
+      "year-end",
+      "age",
+      "occasion",
+      "opportunity"
+    ],
+    "examples": [
+      {
+        "word": "万歳",
+        "reading": "ばんざい",
+        "meaning": "banzai"
+      },
+      {
+        "word": "歳暮",
+        "reading": "せいぼ",
+        "meaning": "year-end gift"
+      },
+      {
+        "word": "歳月",
+        "reading": "さいげつ",
+        "meaning": "time"
+      }
+    ]
+  },
+  {
+    "kanji": "留",
+    "lesson": "L25",
+    "on_readings": [
+      "リュウ",
+      "ル"
+    ],
+    "kun_readings": [
+      "と.める",
+      "と.まる",
+      "とど.める",
+      "とど.まる",
+      "るうぶる"
+    ],
+    "meanings": [
+      "detain",
+      "fasten",
+      "halt",
+      "stop"
+    ],
+    "examples": [
+      {
+        "word": "保留",
+        "reading": "ほりゅう",
+        "meaning": "reservation"
+      },
+      {
+        "word": "在留",
+        "reading": "ざいりゅう",
+        "meaning": "residing (esp. abroad)"
+      },
+      {
+        "word": "書留",
+        "reading": "かきとめ",
+        "meaning": "registered mail"
+      }
+    ]
+  },
+  {
+    "kanji": "議",
+    "lesson": "L25",
+    "on_readings": [
+      "ギ"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "deliberation",
+      "consultation",
+      "debate",
+      "consideration"
+    ],
+    "examples": [
+      {
+        "word": "争議",
+        "reading": "そうぎ",
+        "meaning": "dispute"
+      },
+      {
+        "word": "会議",
+        "reading": "かいぎ",
+        "meaning": "meeting"
+      },
+      {
+        "word": "協議",
+        "reading": "きょうぎ",
+        "meaning": "conference"
+      }
+    ]
+  },
+  {
+    "kanji": "散",
+    "lesson": "L25",
+    "on_readings": [
+      "サン"
+    ],
+    "kun_readings": [
+      "ち.る",
+      "ち.らす",
+      "-ち.らす",
+      "ち.らかす",
+      "ち.らかる",
+      "ち.らばる",
+      "ばら",
+      "ばら.ける"
+    ],
+    "meanings": [
+      "scatter",
+      "disperse",
+      "spend",
+      "squander"
+    ],
+    "examples": [
+      {
+        "word": "分散",
+        "reading": "ぶんさん",
+        "meaning": "dispersion"
+      },
+      {
+        "word": "散々",
+        "reading": "さんざん",
+        "meaning": "thoroughly"
+      },
+      {
+        "word": "散る",
+        "reading": "ちる",
+        "meaning": "to fall (e.g. blossoms, leaves)"
+      }
+    ]
+  },
+  {
+    "kanji": "浴",
+    "lesson": "L25",
+    "on_readings": [
+      "ヨク"
+    ],
+    "kun_readings": [
+      "あ.びる",
+      "あ.びせる"
+    ],
+    "meanings": [
+      "bathe",
+      "be favored with",
+      "bask in"
+    ],
+    "examples": [
+      {
+        "word": "入浴",
+        "reading": "にゅうよく",
+        "meaning": "bathing"
+      },
+      {
+        "word": "浴室",
+        "reading": "よくしつ",
+        "meaning": "bathroom"
+      },
+      {
+        "word": "浴槽",
+        "reading": "よくそう",
+        "meaning": "bathtub"
+      }
+    ]
+  },
+  {
+    "kanji": "降",
+    "lesson": "L25",
+    "on_readings": [
+      "コウ",
+      "ゴ"
+    ],
+    "kun_readings": [
+      "お.りる",
+      "お.ろす",
+      "ふ.る",
+      "ふ.り",
+      "くだ.る",
+      "くだ.す"
+    ],
+    "meanings": [
+      "descend",
+      "precipitate",
+      "fall",
+      "surrender"
+    ],
+    "examples": [
+      {
+        "word": "下降",
+        "reading": "かこう",
+        "meaning": "descent"
+      },
+      {
+        "word": "以降",
+        "reading": "いこう",
+        "meaning": "on and after"
+      },
+      {
+        "word": "已降",
+        "reading": "いこう",
+        "meaning": "on and after"
+      }
+    ]
+  },
+  {
+    "kanji": "欲",
+    "lesson": "L25",
+    "on_readings": [
+      "ヨク"
+    ],
+    "kun_readings": [
+      "ほっ.する",
+      "ほ.しい"
+    ],
+    "meanings": [
+      "longing",
+      "covetousness",
+      "greed",
+      "passion",
+      "desire",
+      "craving"
+    ],
+    "examples": [
+      {
+        "word": "意欲",
+        "reading": "いよく",
+        "meaning": "will"
+      },
+      {
+        "word": "欲望",
+        "reading": "よくぼう",
+        "meaning": "desire"
+      },
+      {
+        "word": "欲求",
+        "reading": "よっきゅう",
+        "meaning": "desire"
+      }
+    ]
+  },
+  {
+    "kanji": "億",
+    "lesson": "L25",
+    "on_readings": [
+      "オク"
+    ],
+    "kun_readings": [],
+    "meanings": [
+      "hundred million",
+      "10**8"
+    ],
+    "examples": [
+      {
+        "word": "一億",
+        "reading": "いちおく",
+        "meaning": "100,000,000"
+      },
+      {
+        "word": "十億",
+        "reading": "じゅうおく",
+        "meaning": "1,000,000,000"
+      },
+      {
+        "word": "百億",
+        "reading": "ひゃくおく",
+        "meaning": "10,000,000,000"
+      }
+    ]
+  }
+]
